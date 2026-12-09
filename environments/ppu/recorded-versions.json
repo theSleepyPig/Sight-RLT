@@ -1,0 +1,454 @@
+{
+  "schema_version": 1,
+  "provenance": "Package metadata exported from the saved PPU training image; filtered to the SFT and AE/readout environment.",
+  "reference_image": "ppu-training:2.0.0-pytorch2.8.0-ppu-py312-cu129-ubuntu24.04",
+  "python_abi": "cp312",
+  "framework": {
+    "torch": {
+      "name": "torch",
+      "version": "2.8.0",
+      "source_type": "image_local_wheel",
+      "wheel": "torch-2.8.0-cp312-cp312-linux_x86_64.whl",
+      "sha256": "6632301ce0e36178bd878d9ba02cbebfa00036723230bf81c73d5479980ff6fe"
+    },
+    "torchvision": {
+      "name": "torchvision",
+      "version": "0.23.0",
+      "source_type": "image_local_wheel",
+      "wheel": "torchvision-0.23.0-cp312-cp312-linux_x86_64.whl",
+      "sha256": "caf3d2677a6815fa478be6802c64df7d2c1843f9884a5b22d75a948e8c23ca87"
+    },
+    "torchaudio": {
+      "name": "torchaudio",
+      "version": "2.8.0",
+      "source_type": "image_local_wheel",
+      "wheel": "torchaudio-2.8.0-cp312-cp312-linux_x86_64.whl",
+      "sha256": "443092e2e6c7fc6baf054458ba23cea6e37e85494d3b93215de3c09795fd7c6f"
+    },
+    "triton": {
+      "name": "triton",
+      "version": "3.4.0+gitd427786a",
+      "source_type": "image_local_wheel",
+      "wheel": "triton-3.4.0+gitd427786a-cp312-cp312-linux_x86_64.whl",
+      "sha256": "8dcd4e7d4832b43e337836455440138fe29b8f2c973e739c0272081daf0ddc59"
+    },
+    "deepspeed": {
+      "name": "deepspeed",
+      "version": "0.14.4",
+      "source_type": "version_pin"
+    }
+  },
+  "application_dependencies": {
+    "augmax": {
+      "name": "augmax",
+      "version": "0.4.1",
+      "source_type": "version_pin"
+    },
+    "av": {
+      "name": "av",
+      "version": "17.0.0",
+      "source_type": "version_pin"
+    },
+    "beartype": {
+      "name": "beartype",
+      "version": "0.19.0",
+      "source_type": "version_pin"
+    },
+    "chex": {
+      "name": "chex",
+      "version": "0.1.90",
+      "source_type": "version_pin"
+    },
+    "cmake": {
+      "name": "cmake",
+      "version": "4.0.2",
+      "source_type": "version_pin"
+    },
+    "datasets": {
+      "name": "datasets",
+      "version": "3.6.0",
+      "source_type": "version_pin"
+    },
+    "deepdiff": {
+      "name": "deepdiff",
+      "version": "8.5.0",
+      "source_type": "version_pin"
+    },
+    "diffusers": {
+      "name": "diffusers",
+      "version": "0.33.1",
+      "source_type": "version_pin"
+    },
+    "dill": {
+      "name": "dill",
+      "version": "0.3.6",
+      "source_type": "version_pin"
+    },
+    "dm-tree": {
+      "name": "dm-tree",
+      "version": "0.1.9",
+      "source_type": "version_pin"
+    },
+    "draccus": {
+      "name": "draccus",
+      "version": "0.10.0",
+      "source_type": "version_pin"
+    },
+    "einops": {
+      "name": "einops",
+      "version": "0.8.1",
+      "source_type": "version_pin"
+    },
+    "equinox": {
+      "name": "equinox",
+      "version": "0.12.2",
+      "source_type": "version_pin"
+    },
+    "etils": {
+      "name": "etils",
+      "version": "1.14.0",
+      "source_type": "version_pin"
+    },
+    "filelock": {
+      "name": "filelock",
+      "version": "3.18.0",
+      "source_type": "version_pin"
+    },
+    "flask": {
+      "name": "Flask",
+      "version": "3.1.1",
+      "source_type": "version_pin"
+    },
+    "flatbuffers": {
+      "name": "flatbuffers",
+      "version": "25.2.10",
+      "source_type": "version_pin"
+    },
+    "flax": {
+      "name": "flax",
+      "version": "0.10.2",
+      "source_type": "version_pin"
+    },
+    "fsspec": {
+      "name": "fsspec",
+      "version": "2025.3.0",
+      "source_type": "version_pin"
+    },
+    "gcsfs": {
+      "name": "gcsfs",
+      "version": "2025.3.0",
+      "source_type": "version_pin"
+    },
+    "gdown": {
+      "name": "gdown",
+      "version": "5.2.0",
+      "source_type": "version_pin"
+    },
+    "gymnasium": {
+      "name": "gymnasium",
+      "version": "0.29.1",
+      "source_type": "version_pin"
+    },
+    "h5py": {
+      "name": "h5py",
+      "version": "3.13.0",
+      "source_type": "version_pin"
+    },
+    "hf-transfer": {
+      "name": "hf_transfer",
+      "version": "0.1.9",
+      "source_type": "version_pin"
+    },
+    "huggingface-hub": {
+      "name": "huggingface-hub",
+      "version": "0.32.3",
+      "source_type": "version_pin"
+    },
+    "imageio": {
+      "name": "imageio",
+      "version": "2.37.0",
+      "source_type": "version_pin"
+    },
+    "imageio-ffmpeg": {
+      "name": "imageio-ffmpeg",
+      "version": "0.6.0",
+      "source_type": "version_pin"
+    },
+    "jax": {
+      "name": "jax",
+      "version": "0.5.3",
+      "source_type": "vendor_wheel",
+      "wheel": "jax-0.5.3-py3-none-any.whl",
+      "sha256": "1483dc237b4f47e41755d69429e8c3c138736716147cd43bb2b99b259d4e3c41"
+    },
+    "jaxlib": {
+      "name": "jaxlib",
+      "version": "0.5.3",
+      "source_type": "vendor_wheel",
+      "wheel": "jaxlib-0.5.3-cp312-cp312-manylinux2014_x86_64.whl",
+      "sha256": "5a5e88ab1cd6fdf78d69abe3544e8f09cce200dd339bb85fbe3c2ea67f2a5e68"
+    },
+    "jaxtyping": {
+      "name": "jaxtyping",
+      "version": "0.2.36",
+      "source_type": "version_pin"
+    },
+    "jsonlines": {
+      "name": "jsonlines",
+      "version": "4.0.0",
+      "source_type": "version_pin"
+    },
+    "llvmlite": {
+      "name": "llvmlite",
+      "version": "0.44.0",
+      "source_type": "version_pin"
+    },
+    "ml-collections": {
+      "name": "ml_collections",
+      "version": "1.0.0",
+      "source_type": "version_pin"
+    },
+    "ml-dtypes": {
+      "name": "ml-dtypes",
+      "version": "0.4.1",
+      "source_type": "vendor_wheel",
+      "wheel": "ml_dtypes-0.4.1-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "sha256": "126e7d679b8676d1a958f2651949fbfa182832c3cd08020d8facd94e4114f3e9"
+    },
+    "msgpack": {
+      "name": "msgpack",
+      "version": "1.1.0",
+      "source_type": "version_pin"
+    },
+    "numba": {
+      "name": "numba",
+      "version": "0.61.2",
+      "source_type": "version_pin"
+    },
+    "numpy": {
+      "name": "numpy",
+      "version": "1.26.4",
+      "source_type": "vendor_wheel",
+      "wheel": "numpy-1.26.4-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "sha256": "675d61ffbfa78604709862923189bad94014bef562cc35cf61d3a07bba02a7ed"
+    },
+    "numpydantic": {
+      "name": "numpydantic",
+      "version": "1.6.9",
+      "source_type": "version_pin"
+    },
+    "omegaconf": {
+      "name": "omegaconf",
+      "version": "2.3.0",
+      "source_type": "version_pin"
+    },
+    "opencv-python": {
+      "name": "opencv-python",
+      "version": "4.11.0.86",
+      "source_type": "version_pin"
+    },
+    "opencv-python-headless": {
+      "name": "opencv-python-headless",
+      "version": "4.11.0.86",
+      "source_type": "version_pin"
+    },
+    "opt-einsum": {
+      "name": "opt_einsum",
+      "version": "3.4.0",
+      "source_type": "version_pin"
+    },
+    "optax": {
+      "name": "optax",
+      "version": "0.2.4",
+      "source_type": "version_pin"
+    },
+    "orbax-checkpoint": {
+      "name": "orbax-checkpoint",
+      "version": "0.11.13",
+      "source_type": "version_pin"
+    },
+    "packaging": {
+      "name": "packaging",
+      "version": "25.0",
+      "source_type": "version_pin"
+    },
+    "pandas": {
+      "name": "pandas",
+      "version": "2.2.3",
+      "source_type": "version_pin"
+    },
+    "pillow": {
+      "name": "pillow",
+      "version": "11.2.1",
+      "source_type": "version_pin"
+    },
+    "polars": {
+      "name": "polars",
+      "version": "1.30.0",
+      "source_type": "version_pin"
+    },
+    "protobuf": {
+      "name": "protobuf",
+      "version": "4.25.8",
+      "source_type": "version_pin"
+    },
+    "psutil": {
+      "name": "psutil",
+      "version": "7.2.2",
+      "source_type": "version_pin"
+    },
+    "pyarrow": {
+      "name": "pyarrow",
+      "version": "20.0.0",
+      "source_type": "version_pin"
+    },
+    "pydantic": {
+      "name": "pydantic",
+      "version": "2.11.5",
+      "source_type": "version_pin"
+    },
+    "pydantic-core": {
+      "name": "pydantic_core",
+      "version": "2.33.2",
+      "source_type": "version_pin"
+    },
+    "pymunk": {
+      "name": "pymunk",
+      "version": "7.0.0",
+      "source_type": "version_pin"
+    },
+    "pynput": {
+      "name": "pynput",
+      "version": "1.8.1",
+      "source_type": "version_pin"
+    },
+    "pyyaml": {
+      "name": "PyYAML",
+      "version": "6.0.2",
+      "source_type": "version_pin"
+    },
+    "pyzmq": {
+      "name": "pyzmq",
+      "version": "26.4.0",
+      "source_type": "version_pin"
+    },
+    "requests": {
+      "name": "requests",
+      "version": "2.32.3",
+      "source_type": "version_pin"
+    },
+    "rerun-sdk": {
+      "name": "rerun-sdk",
+      "version": "0.23.1",
+      "source_type": "version_pin"
+    },
+    "rich": {
+      "name": "rich",
+      "version": "14.0.0",
+      "source_type": "version_pin"
+    },
+    "safetensors": {
+      "name": "safetensors",
+      "version": "0.5.3",
+      "source_type": "version_pin"
+    },
+    "scipy": {
+      "name": "scipy",
+      "version": "1.16.3",
+      "source_type": "version_pin"
+    },
+    "sentencepiece": {
+      "name": "sentencepiece",
+      "version": "0.2.0",
+      "source_type": "version_pin"
+    },
+    "tensorstore": {
+      "name": "tensorstore",
+      "version": "0.1.74",
+      "source_type": "version_pin"
+    },
+    "termcolor": {
+      "name": "termcolor",
+      "version": "3.1.0",
+      "source_type": "version_pin"
+    },
+    "tokenizers": {
+      "name": "tokenizers",
+      "version": "0.21.4",
+      "source_type": "version_pin"
+    },
+    "torchcodec": {
+      "name": "torchcodec",
+      "version": "0.4.0",
+      "source_type": "version_pin"
+    },
+    "tqdm": {
+      "name": "tqdm",
+      "version": "4.67.1",
+      "source_type": "version_pin"
+    },
+    "tqdm-loggable": {
+      "name": "tqdm-loggable",
+      "version": "0.2",
+      "source_type": "version_pin"
+    },
+    "transformers": {
+      "name": "transformers",
+      "version": "4.53.2",
+      "source_type": "version_pin"
+    },
+    "treescope": {
+      "name": "treescope",
+      "version": "0.1.9",
+      "source_type": "version_pin"
+    },
+    "typing-extensions": {
+      "name": "typing_extensions",
+      "version": "4.13.2",
+      "source_type": "version_pin"
+    },
+    "tyro": {
+      "name": "tyro",
+      "version": "0.9.22",
+      "source_type": "version_pin"
+    },
+    "wandb": {
+      "name": "wandb",
+      "version": "0.19.11",
+      "source_type": "version_pin"
+    },
+    "websockets": {
+      "name": "websockets",
+      "version": "15.0.1",
+      "source_type": "version_pin"
+    },
+    "zarr": {
+      "name": "zarr",
+      "version": "3.0.8",
+      "source_type": "version_pin"
+    }
+  },
+  "lerobot": {
+    "repository": "https://github.com/huggingface/lerobot",
+    "commit": "0cf864870cf29f4738d3ade893e6fd13fbd7cdb5"
+  },
+  "source_code": {
+    "openpi": "src/openpi",
+    "openpi_client": "packages/openpi-client/src/openpi_client"
+  },
+  "system": {
+    "python_version": "3.12.3",
+    "os": "Ubuntu 24.04.2 LTS",
+    "ffmpeg_cli_on_path": false
+  },
+  "transformers_patch_checks": {
+    "source": "SHA-256 values reported from the saved training image",
+    "files": {
+      "models/gemma/configuration_gemma.py": "26fd0d0f52730ab32b6f337eb73ae9a26cb71ae0915bc49eced1d0e2ed8d0ec6",
+      "models/gemma/modeling_gemma.py": "17eeb54e277939e58cd6f8a92719a275e36baf0c9f463b2754227d42f87aedde",
+      "models/paligemma/modeling_paligemma.py": "c945d330b829264f927f3ee5339f977238631772de07a28e855e265bb85fd53c",
+      "models/siglip/modeling_siglip.py": "ef2e99500f263fdd78db9d4d9a255e29d844eb92f53c25ad640f8056700ef84b"
+    },
+    "matches_bundled_files": true
+  }
+}

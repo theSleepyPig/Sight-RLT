@@ -1,0 +1,3452 @@
+[
+  {
+    "kind": "base",
+    "task": "peg",
+    "method": "shared",
+    "seed": "",
+    "episode": "",
+    "hf_path": "peg/base/model.safetensors",
+    "bytes": 7473091464,
+    "sha256": ""
+  },
+  {
+    "kind": "base",
+    "task": "peg",
+    "method": "shared",
+    "seed": "",
+    "episode": "",
+    "hf_path": "peg/base/metadata.pt",
+    "bytes": 3251,
+    "sha256": "23c2de885497f824829f4f1fa229f0cfcd4483d60931b8af92cf7308d953d83a"
+  },
+  {
+    "kind": "base",
+    "task": "peg",
+    "method": "shared",
+    "seed": "",
+    "episode": "",
+    "hf_path": "peg/base/assets/maniskill_peginsertionside_centered3mm_joint_recovery100x4/norm_stats.json",
+    "bytes": 2155,
+    "sha256": "49a01f52984961fa0b81877e87f8f3f71688256b7a89dcf269f1b204c3131769"
+  },
+  {
+    "kind": "readout",
+    "task": "peg",
+    "method": "rlt",
+    "seed": "",
+    "episode": "",
+    "hf_path": "peg/rlt/readout.pt",
+    "bytes": 2966111513,
+    "sha256": ""
+  },
+  {
+    "kind": "readout",
+    "task": "peg",
+    "method": "sight",
+    "seed": "",
+    "episode": "",
+    "hf_path": "peg/sight/readout.pt",
+    "bytes": 18831717,
+    "sha256": ""
+  },
+  {
+    "kind": "dataset_directory",
+    "task": "peg",
+    "method": "shared",
+    "seed": "",
+    "episode": "",
+    "hf_path": "peg/maniskill_peginsertionside_centered3mm_joint_recovery100x4/",
+    "bytes": "",
+    "sha256": ""
+  },
+  {
+    "kind": "base",
+    "task": "kit",
+    "method": "shared",
+    "seed": "",
+    "episode": "",
+    "hf_path": "kit/base/model.safetensors",
+    "bytes": 7473091464,
+    "sha256": ""
+  },
+  {
+    "kind": "base",
+    "task": "kit",
+    "method": "shared",
+    "seed": "",
+    "episode": "",
+    "hf_path": "kit/base/metadata.pt",
+    "bytes": 3379,
+    "sha256": "6636730057c9a54d8d2995488060394d30cf26d00be2e0143f4d9cd3e27e4091"
+  },
+  {
+    "kind": "base",
+    "task": "kit",
+    "method": "shared",
+    "seed": "",
+    "episode": "",
+    "hf_path": "kit/base/assets/maniskill_ravens_kitting_lshape_c1p5mm_depth20_easy_v16_yaw30_goal20_noise02_nearalign_100x4/norm_stats.json",
+    "bytes": 2223,
+    "sha256": "c9e8f66aced75c27a8a4e0fbc970c92c046cfdf90574413c0209be9b87e8406d"
+  },
+  {
+    "kind": "readout",
+    "task": "kit",
+    "method": "rlt",
+    "seed": "",
+    "episode": "",
+    "hf_path": "kit/rlt/readout.pt",
+    "bytes": 2966112089,
+    "sha256": ""
+  },
+  {
+    "kind": "readout",
+    "task": "kit",
+    "method": "sight",
+    "seed": "",
+    "episode": "",
+    "hf_path": "kit/sight/readout.pt",
+    "bytes": 18831973,
+    "sha256": ""
+  },
+  {
+    "kind": "dataset_directory",
+    "task": "kit",
+    "method": "shared",
+    "seed": "",
+    "episode": "",
+    "hf_path": "kit/maniskill_ravens_kitting_lshape_c1p5mm_depth20_easy_v16_yaw30_goal20_noise02_nearalign_100x4/",
+    "bytes": "",
+    "sha256": ""
+  },
+  {
+    "kind": "base",
+    "task": "lift",
+    "method": "shared",
+    "seed": "",
+    "episode": "",
+    "hf_path": "lift/base/model.safetensors",
+    "bytes": 7473091464,
+    "sha256": ""
+  },
+  {
+    "kind": "base",
+    "task": "lift",
+    "method": "shared",
+    "seed": "",
+    "episode": "",
+    "hf_path": "lift/base/metadata.pt",
+    "bytes": 3379,
+    "sha256": "a1b4f201755c817913064d4c39b530852eb961c5f36a2d67c3cb335a8ac146ec"
+  },
+  {
+    "kind": "base",
+    "task": "lift",
+    "method": "shared",
+    "seed": "",
+    "episode": "",
+    "hf_path": "lift/base/assets/maniskill_lift_stable_v8_joint_1x100_10hz_slow_once_threeview/norm_stats.json",
+    "bytes": 2220,
+    "sha256": "e812fe5f40f7afeb9db238a38a8a02c198db28ec67219f4088c47860475f9d59"
+  },
+  {
+    "kind": "readout",
+    "task": "lift",
+    "method": "rlt",
+    "seed": "",
+    "episode": "",
+    "hf_path": "lift/rlt/readout.pt",
+    "bytes": 2966112089,
+    "sha256": ""
+  },
+  {
+    "kind": "readout",
+    "task": "lift",
+    "method": "sight",
+    "seed": "",
+    "episode": "",
+    "hf_path": "lift/sight/readout.pt",
+    "bytes": 18831973,
+    "sha256": ""
+  },
+  {
+    "kind": "dataset_directory",
+    "task": "lift",
+    "method": "shared",
+    "seed": "",
+    "episode": "",
+    "hf_path": "lift/maniskill_lift_stable_v8_joint_1x100_10hz_slow_once_threeview/",
+    "bytes": "",
+    "sha256": ""
+  },
+  {
+    "kind": "base",
+    "task": "charger",
+    "method": "shared",
+    "seed": "",
+    "episode": "",
+    "hf_path": "charger/base/model.safetensors",
+    "bytes": 7473091464,
+    "sha256": ""
+  },
+  {
+    "kind": "base",
+    "task": "charger",
+    "method": "shared",
+    "seed": "",
+    "episode": "",
+    "hf_path": "charger/base/metadata.pt",
+    "bytes": 3379,
+    "sha256": "77346bc09464eee3ce57e8ac9e2753ef29402e26686ad3f888ed3155b810c935"
+  },
+  {
+    "kind": "base",
+    "task": "charger",
+    "method": "shared",
+    "seed": "",
+    "episode": "",
+    "hf_path": "charger/base/assets/maniskill_plugcharger_kitmatched_sidezoom_v1_recovery100x4/norm_stats.json",
+    "bytes": 2212,
+    "sha256": "e03f21bfb5575593e9eeb068f5339b302de5eefd657d333d585a71663855604a"
+  },
+  {
+    "kind": "readout",
+    "task": "charger",
+    "method": "rlt",
+    "seed": "",
+    "episode": "",
+    "hf_path": "charger/rlt/readout.pt",
+    "bytes": 2966112345,
+    "sha256": ""
+  },
+  {
+    "kind": "readout",
+    "task": "charger",
+    "method": "sight",
+    "seed": "",
+    "episode": "",
+    "hf_path": "charger/sight/readout.pt",
+    "bytes": 18832037,
+    "sha256": ""
+  },
+  {
+    "kind": "dataset_directory",
+    "task": "charger",
+    "method": "shared",
+    "seed": "",
+    "episode": "",
+    "hf_path": "charger/maniskill_plugcharger_kitmatched_sidezoom_v1_recovery100x4/",
+    "bytes": "",
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "peg",
+    "method": "rlt",
+    "seed": "0",
+    "episode": 440,
+    "hf_path": "peg/rlt/seed0/rl_ep00440.pt",
+    "bytes": 36919803,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "peg",
+    "method": "rlt",
+    "seed": "0",
+    "episode": 460,
+    "hf_path": "peg/rlt/seed0/rl_ep00460.pt",
+    "bytes": 36919803,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "peg",
+    "method": "rlt",
+    "seed": "0",
+    "episode": 480,
+    "hf_path": "peg/rlt/seed0/rl_ep00480.pt",
+    "bytes": 36919803,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "peg",
+    "method": "rlt",
+    "seed": "0",
+    "episode": 500,
+    "hf_path": "peg/rlt/seed0/rl_ep00500.pt",
+    "bytes": 36919803,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "peg",
+    "method": "rlt",
+    "seed": "1",
+    "episode": 440,
+    "hf_path": "peg/rlt/seed1/rl_ep00440.pt",
+    "bytes": 36919803,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "peg",
+    "method": "rlt",
+    "seed": "1",
+    "episode": 460,
+    "hf_path": "peg/rlt/seed1/rl_ep00460.pt",
+    "bytes": 36919803,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "peg",
+    "method": "rlt",
+    "seed": "1",
+    "episode": 480,
+    "hf_path": "peg/rlt/seed1/rl_ep00480.pt",
+    "bytes": 36919803,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "peg",
+    "method": "rlt",
+    "seed": "1",
+    "episode": 500,
+    "hf_path": "peg/rlt/seed1/rl_ep00500.pt",
+    "bytes": 36919803,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "peg",
+    "method": "rlt",
+    "seed": "2",
+    "episode": 440,
+    "hf_path": "peg/rlt/seed2/rl_ep00440.pt",
+    "bytes": 36919803,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "peg",
+    "method": "rlt",
+    "seed": "2",
+    "episode": 460,
+    "hf_path": "peg/rlt/seed2/rl_ep00460.pt",
+    "bytes": 36919803,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "peg",
+    "method": "rlt",
+    "seed": "2",
+    "episode": 480,
+    "hf_path": "peg/rlt/seed2/rl_ep00480.pt",
+    "bytes": 36919803,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "peg",
+    "method": "rlt",
+    "seed": "2",
+    "episode": 500,
+    "hf_path": "peg/rlt/seed2/rl_ep00500.pt",
+    "bytes": 36919803,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "peg",
+    "method": "rlt",
+    "seed": "3",
+    "episode": 440,
+    "hf_path": "peg/rlt/seed3/rl_ep00440.pt",
+    "bytes": 36919803,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "peg",
+    "method": "rlt",
+    "seed": "3",
+    "episode": 460,
+    "hf_path": "peg/rlt/seed3/rl_ep00460.pt",
+    "bytes": 36919803,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "peg",
+    "method": "rlt",
+    "seed": "3",
+    "episode": 480,
+    "hf_path": "peg/rlt/seed3/rl_ep00480.pt",
+    "bytes": 36919803,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "peg",
+    "method": "rlt",
+    "seed": "3",
+    "episode": 500,
+    "hf_path": "peg/rlt/seed3/rl_ep00500.pt",
+    "bytes": 36919803,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "peg",
+    "method": "rlt",
+    "seed": "4",
+    "episode": 440,
+    "hf_path": "peg/rlt/seed4/rl_ep00440.pt",
+    "bytes": 36919803,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "peg",
+    "method": "rlt",
+    "seed": "4",
+    "episode": 460,
+    "hf_path": "peg/rlt/seed4/rl_ep00460.pt",
+    "bytes": 36919803,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "peg",
+    "method": "rlt",
+    "seed": "4",
+    "episode": 480,
+    "hf_path": "peg/rlt/seed4/rl_ep00480.pt",
+    "bytes": 36919803,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "peg",
+    "method": "rlt",
+    "seed": "4",
+    "episode": 500,
+    "hf_path": "peg/rlt/seed4/rl_ep00500.pt",
+    "bytes": 36919803,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "peg",
+    "method": "sight",
+    "seed": "0",
+    "episode": 440,
+    "hf_path": "peg/sight/seed0/rl_ep00440.pt",
+    "bytes": 72390127,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "peg",
+    "method": "sight",
+    "seed": "0",
+    "episode": 460,
+    "hf_path": "peg/sight/seed0/rl_ep00460.pt",
+    "bytes": 72390127,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "peg",
+    "method": "sight",
+    "seed": "0",
+    "episode": 480,
+    "hf_path": "peg/sight/seed0/rl_ep00480.pt",
+    "bytes": 72390127,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "peg",
+    "method": "sight",
+    "seed": "0",
+    "episode": 500,
+    "hf_path": "peg/sight/seed0/rl_ep00500.pt",
+    "bytes": 72390127,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "peg",
+    "method": "sight",
+    "seed": "1",
+    "episode": 440,
+    "hf_path": "peg/sight/seed1/rl_ep00440.pt",
+    "bytes": 72390127,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "peg",
+    "method": "sight",
+    "seed": "1",
+    "episode": 460,
+    "hf_path": "peg/sight/seed1/rl_ep00460.pt",
+    "bytes": 72390127,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "peg",
+    "method": "sight",
+    "seed": "1",
+    "episode": 480,
+    "hf_path": "peg/sight/seed1/rl_ep00480.pt",
+    "bytes": 72390127,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "peg",
+    "method": "sight",
+    "seed": "1",
+    "episode": 500,
+    "hf_path": "peg/sight/seed1/rl_ep00500.pt",
+    "bytes": 72390127,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "peg",
+    "method": "sight",
+    "seed": "2",
+    "episode": 440,
+    "hf_path": "peg/sight/seed2/rl_ep00440.pt",
+    "bytes": 72390127,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "peg",
+    "method": "sight",
+    "seed": "2",
+    "episode": 460,
+    "hf_path": "peg/sight/seed2/rl_ep00460.pt",
+    "bytes": 72390127,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "peg",
+    "method": "sight",
+    "seed": "2",
+    "episode": 480,
+    "hf_path": "peg/sight/seed2/rl_ep00480.pt",
+    "bytes": 72390127,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "peg",
+    "method": "sight",
+    "seed": "2",
+    "episode": 500,
+    "hf_path": "peg/sight/seed2/rl_ep00500.pt",
+    "bytes": 72390127,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "peg",
+    "method": "sight",
+    "seed": "3",
+    "episode": 440,
+    "hf_path": "peg/sight/seed3/rl_ep00440.pt",
+    "bytes": 72390127,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "peg",
+    "method": "sight",
+    "seed": "3",
+    "episode": 460,
+    "hf_path": "peg/sight/seed3/rl_ep00460.pt",
+    "bytes": 72390127,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "peg",
+    "method": "sight",
+    "seed": "3",
+    "episode": 480,
+    "hf_path": "peg/sight/seed3/rl_ep00480.pt",
+    "bytes": 72390127,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "peg",
+    "method": "sight",
+    "seed": "3",
+    "episode": 500,
+    "hf_path": "peg/sight/seed3/rl_ep00500.pt",
+    "bytes": 72390127,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "peg",
+    "method": "sight",
+    "seed": "4",
+    "episode": 440,
+    "hf_path": "peg/sight/seed4/rl_ep00440.pt",
+    "bytes": 72390127,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "peg",
+    "method": "sight",
+    "seed": "4",
+    "episode": 460,
+    "hf_path": "peg/sight/seed4/rl_ep00460.pt",
+    "bytes": 72390127,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "peg",
+    "method": "sight",
+    "seed": "4",
+    "episode": 480,
+    "hf_path": "peg/sight/seed4/rl_ep00480.pt",
+    "bytes": 72390127,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "peg",
+    "method": "sight",
+    "seed": "4",
+    "episode": 500,
+    "hf_path": "peg/sight/seed4/rl_ep00500.pt",
+    "bytes": 72390127,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "kit",
+    "method": "rlt",
+    "seed": "0",
+    "episode": 440,
+    "hf_path": "kit/rlt/seed0/rl_ep00440.pt",
+    "bytes": 36919803,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "kit",
+    "method": "rlt",
+    "seed": "0",
+    "episode": 460,
+    "hf_path": "kit/rlt/seed0/rl_ep00460.pt",
+    "bytes": 36919803,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "kit",
+    "method": "rlt",
+    "seed": "0",
+    "episode": 480,
+    "hf_path": "kit/rlt/seed0/rl_ep00480.pt",
+    "bytes": 36919803,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "kit",
+    "method": "rlt",
+    "seed": "0",
+    "episode": 500,
+    "hf_path": "kit/rlt/seed0/rl_ep00500.pt",
+    "bytes": 36919803,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "kit",
+    "method": "rlt",
+    "seed": "1",
+    "episode": 440,
+    "hf_path": "kit/rlt/seed1/rl_ep00440.pt",
+    "bytes": 36919803,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "kit",
+    "method": "rlt",
+    "seed": "1",
+    "episode": 460,
+    "hf_path": "kit/rlt/seed1/rl_ep00460.pt",
+    "bytes": 36919803,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "kit",
+    "method": "rlt",
+    "seed": "1",
+    "episode": 480,
+    "hf_path": "kit/rlt/seed1/rl_ep00480.pt",
+    "bytes": 36919803,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "kit",
+    "method": "rlt",
+    "seed": "1",
+    "episode": 500,
+    "hf_path": "kit/rlt/seed1/rl_ep00500.pt",
+    "bytes": 36919803,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "kit",
+    "method": "rlt",
+    "seed": "2",
+    "episode": 440,
+    "hf_path": "kit/rlt/seed2/rl_ep00440.pt",
+    "bytes": 36919803,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "kit",
+    "method": "rlt",
+    "seed": "2",
+    "episode": 460,
+    "hf_path": "kit/rlt/seed2/rl_ep00460.pt",
+    "bytes": 36919803,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "kit",
+    "method": "rlt",
+    "seed": "2",
+    "episode": 480,
+    "hf_path": "kit/rlt/seed2/rl_ep00480.pt",
+    "bytes": 36919803,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "kit",
+    "method": "rlt",
+    "seed": "2",
+    "episode": 500,
+    "hf_path": "kit/rlt/seed2/rl_ep00500.pt",
+    "bytes": 36919803,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "kit",
+    "method": "rlt",
+    "seed": "3",
+    "episode": 440,
+    "hf_path": "kit/rlt/seed3/rl_ep00440.pt",
+    "bytes": 36919803,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "kit",
+    "method": "rlt",
+    "seed": "3",
+    "episode": 460,
+    "hf_path": "kit/rlt/seed3/rl_ep00460.pt",
+    "bytes": 36919803,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "kit",
+    "method": "rlt",
+    "seed": "3",
+    "episode": 480,
+    "hf_path": "kit/rlt/seed3/rl_ep00480.pt",
+    "bytes": 36919803,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "kit",
+    "method": "rlt",
+    "seed": "3",
+    "episode": 500,
+    "hf_path": "kit/rlt/seed3/rl_ep00500.pt",
+    "bytes": 36919803,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "kit",
+    "method": "rlt",
+    "seed": "4",
+    "episode": 440,
+    "hf_path": "kit/rlt/seed4/rl_ep00440.pt",
+    "bytes": 36919803,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "kit",
+    "method": "rlt",
+    "seed": "4",
+    "episode": 460,
+    "hf_path": "kit/rlt/seed4/rl_ep00460.pt",
+    "bytes": 36919803,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "kit",
+    "method": "rlt",
+    "seed": "4",
+    "episode": 480,
+    "hf_path": "kit/rlt/seed4/rl_ep00480.pt",
+    "bytes": 36919803,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "kit",
+    "method": "rlt",
+    "seed": "4",
+    "episode": 500,
+    "hf_path": "kit/rlt/seed4/rl_ep00500.pt",
+    "bytes": 36919803,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "kit",
+    "method": "sight",
+    "seed": "0",
+    "episode": 440,
+    "hf_path": "kit/sight/seed0/rl_ep00440.pt",
+    "bytes": 72390447,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "kit",
+    "method": "sight",
+    "seed": "0",
+    "episode": 460,
+    "hf_path": "kit/sight/seed0/rl_ep00460.pt",
+    "bytes": 72390447,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "kit",
+    "method": "sight",
+    "seed": "0",
+    "episode": 480,
+    "hf_path": "kit/sight/seed0/rl_ep00480.pt",
+    "bytes": 72390447,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "kit",
+    "method": "sight",
+    "seed": "0",
+    "episode": 500,
+    "hf_path": "kit/sight/seed0/rl_ep00500.pt",
+    "bytes": 72390447,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "kit",
+    "method": "sight",
+    "seed": "1",
+    "episode": 440,
+    "hf_path": "kit/sight/seed1/rl_ep00440.pt",
+    "bytes": 72390447,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "kit",
+    "method": "sight",
+    "seed": "1",
+    "episode": 460,
+    "hf_path": "kit/sight/seed1/rl_ep00460.pt",
+    "bytes": 72390447,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "kit",
+    "method": "sight",
+    "seed": "1",
+    "episode": 480,
+    "hf_path": "kit/sight/seed1/rl_ep00480.pt",
+    "bytes": 72390447,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "kit",
+    "method": "sight",
+    "seed": "1",
+    "episode": 500,
+    "hf_path": "kit/sight/seed1/rl_ep00500.pt",
+    "bytes": 72390447,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "kit",
+    "method": "sight",
+    "seed": "2",
+    "episode": 440,
+    "hf_path": "kit/sight/seed2/rl_ep00440.pt",
+    "bytes": 72390447,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "kit",
+    "method": "sight",
+    "seed": "2",
+    "episode": 460,
+    "hf_path": "kit/sight/seed2/rl_ep00460.pt",
+    "bytes": 72390447,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "kit",
+    "method": "sight",
+    "seed": "2",
+    "episode": 480,
+    "hf_path": "kit/sight/seed2/rl_ep00480.pt",
+    "bytes": 72390447,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "kit",
+    "method": "sight",
+    "seed": "2",
+    "episode": 500,
+    "hf_path": "kit/sight/seed2/rl_ep00500.pt",
+    "bytes": 72390447,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "kit",
+    "method": "sight",
+    "seed": "3",
+    "episode": 440,
+    "hf_path": "kit/sight/seed3/rl_ep00440.pt",
+    "bytes": 72390447,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "kit",
+    "method": "sight",
+    "seed": "3",
+    "episode": 460,
+    "hf_path": "kit/sight/seed3/rl_ep00460.pt",
+    "bytes": 72390447,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "kit",
+    "method": "sight",
+    "seed": "3",
+    "episode": 480,
+    "hf_path": "kit/sight/seed3/rl_ep00480.pt",
+    "bytes": 72390447,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "kit",
+    "method": "sight",
+    "seed": "3",
+    "episode": 500,
+    "hf_path": "kit/sight/seed3/rl_ep00500.pt",
+    "bytes": 72390447,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "kit",
+    "method": "sight",
+    "seed": "4",
+    "episode": 440,
+    "hf_path": "kit/sight/seed4/rl_ep00440.pt",
+    "bytes": 72390447,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "kit",
+    "method": "sight",
+    "seed": "4",
+    "episode": 460,
+    "hf_path": "kit/sight/seed4/rl_ep00460.pt",
+    "bytes": 72390447,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "kit",
+    "method": "sight",
+    "seed": "4",
+    "episode": 480,
+    "hf_path": "kit/sight/seed4/rl_ep00480.pt",
+    "bytes": 72390447,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "kit",
+    "method": "sight",
+    "seed": "4",
+    "episode": 500,
+    "hf_path": "kit/sight/seed4/rl_ep00500.pt",
+    "bytes": 72390447,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "lift",
+    "method": "rlt",
+    "seed": "0",
+    "episode": 440,
+    "hf_path": "lift/rlt/seed0/rl_ep00440.pt",
+    "bytes": 36919739,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "lift",
+    "method": "rlt",
+    "seed": "0",
+    "episode": 460,
+    "hf_path": "lift/rlt/seed0/rl_ep00460.pt",
+    "bytes": 36919739,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "lift",
+    "method": "rlt",
+    "seed": "0",
+    "episode": 480,
+    "hf_path": "lift/rlt/seed0/rl_ep00480.pt",
+    "bytes": 36919739,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "lift",
+    "method": "rlt",
+    "seed": "0",
+    "episode": 500,
+    "hf_path": "lift/rlt/seed0/rl_ep00500.pt",
+    "bytes": 36919739,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "lift",
+    "method": "rlt",
+    "seed": "1",
+    "episode": 440,
+    "hf_path": "lift/rlt/seed1/rl_ep00440.pt",
+    "bytes": 36919739,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "lift",
+    "method": "rlt",
+    "seed": "1",
+    "episode": 460,
+    "hf_path": "lift/rlt/seed1/rl_ep00460.pt",
+    "bytes": 36919739,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "lift",
+    "method": "rlt",
+    "seed": "1",
+    "episode": 480,
+    "hf_path": "lift/rlt/seed1/rl_ep00480.pt",
+    "bytes": 36919739,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "lift",
+    "method": "rlt",
+    "seed": "1",
+    "episode": 500,
+    "hf_path": "lift/rlt/seed1/rl_ep00500.pt",
+    "bytes": 36919739,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "lift",
+    "method": "rlt",
+    "seed": "2",
+    "episode": 440,
+    "hf_path": "lift/rlt/seed2/rl_ep00440.pt",
+    "bytes": 36919739,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "lift",
+    "method": "rlt",
+    "seed": "2",
+    "episode": 460,
+    "hf_path": "lift/rlt/seed2/rl_ep00460.pt",
+    "bytes": 36919739,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "lift",
+    "method": "rlt",
+    "seed": "2",
+    "episode": 480,
+    "hf_path": "lift/rlt/seed2/rl_ep00480.pt",
+    "bytes": 36919739,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "lift",
+    "method": "rlt",
+    "seed": "2",
+    "episode": 500,
+    "hf_path": "lift/rlt/seed2/rl_ep00500.pt",
+    "bytes": 36919739,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "lift",
+    "method": "rlt",
+    "seed": "3",
+    "episode": 440,
+    "hf_path": "lift/rlt/seed3/rl_ep00440.pt",
+    "bytes": 36919739,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "lift",
+    "method": "rlt",
+    "seed": "3",
+    "episode": 460,
+    "hf_path": "lift/rlt/seed3/rl_ep00460.pt",
+    "bytes": 36919739,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "lift",
+    "method": "rlt",
+    "seed": "3",
+    "episode": 480,
+    "hf_path": "lift/rlt/seed3/rl_ep00480.pt",
+    "bytes": 36919739,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "lift",
+    "method": "rlt",
+    "seed": "3",
+    "episode": 500,
+    "hf_path": "lift/rlt/seed3/rl_ep00500.pt",
+    "bytes": 36919739,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "lift",
+    "method": "rlt",
+    "seed": "4",
+    "episode": 440,
+    "hf_path": "lift/rlt/seed4/rl_ep00440.pt",
+    "bytes": 36919739,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "lift",
+    "method": "rlt",
+    "seed": "4",
+    "episode": 460,
+    "hf_path": "lift/rlt/seed4/rl_ep00460.pt",
+    "bytes": 36919739,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "lift",
+    "method": "rlt",
+    "seed": "4",
+    "episode": 480,
+    "hf_path": "lift/rlt/seed4/rl_ep00480.pt",
+    "bytes": 36919739,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "lift",
+    "method": "rlt",
+    "seed": "4",
+    "episode": 500,
+    "hf_path": "lift/rlt/seed4/rl_ep00500.pt",
+    "bytes": 36919739,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "lift",
+    "method": "sight",
+    "seed": "0",
+    "episode": 440,
+    "hf_path": "lift/sight/seed0/rl_ep00440.pt",
+    "bytes": 72390255,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "lift",
+    "method": "sight",
+    "seed": "0",
+    "episode": 460,
+    "hf_path": "lift/sight/seed0/rl_ep00460.pt",
+    "bytes": 72390255,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "lift",
+    "method": "sight",
+    "seed": "0",
+    "episode": 480,
+    "hf_path": "lift/sight/seed0/rl_ep00480.pt",
+    "bytes": 72390255,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "lift",
+    "method": "sight",
+    "seed": "0",
+    "episode": 500,
+    "hf_path": "lift/sight/seed0/rl_ep00500.pt",
+    "bytes": 72390255,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "lift",
+    "method": "sight",
+    "seed": "1",
+    "episode": 440,
+    "hf_path": "lift/sight/seed1/rl_ep00440.pt",
+    "bytes": 72390255,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "lift",
+    "method": "sight",
+    "seed": "1",
+    "episode": 460,
+    "hf_path": "lift/sight/seed1/rl_ep00460.pt",
+    "bytes": 72390255,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "lift",
+    "method": "sight",
+    "seed": "1",
+    "episode": 480,
+    "hf_path": "lift/sight/seed1/rl_ep00480.pt",
+    "bytes": 72390255,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "lift",
+    "method": "sight",
+    "seed": "1",
+    "episode": 500,
+    "hf_path": "lift/sight/seed1/rl_ep00500.pt",
+    "bytes": 72390255,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "lift",
+    "method": "sight",
+    "seed": "2",
+    "episode": 440,
+    "hf_path": "lift/sight/seed2/rl_ep00440.pt",
+    "bytes": 72390255,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "lift",
+    "method": "sight",
+    "seed": "2",
+    "episode": 460,
+    "hf_path": "lift/sight/seed2/rl_ep00460.pt",
+    "bytes": 72390255,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "lift",
+    "method": "sight",
+    "seed": "2",
+    "episode": 480,
+    "hf_path": "lift/sight/seed2/rl_ep00480.pt",
+    "bytes": 72390255,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "lift",
+    "method": "sight",
+    "seed": "2",
+    "episode": 500,
+    "hf_path": "lift/sight/seed2/rl_ep00500.pt",
+    "bytes": 72390255,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "lift",
+    "method": "sight",
+    "seed": "3",
+    "episode": 440,
+    "hf_path": "lift/sight/seed3/rl_ep00440.pt",
+    "bytes": 72390255,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "lift",
+    "method": "sight",
+    "seed": "3",
+    "episode": 460,
+    "hf_path": "lift/sight/seed3/rl_ep00460.pt",
+    "bytes": 72390255,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "lift",
+    "method": "sight",
+    "seed": "3",
+    "episode": 480,
+    "hf_path": "lift/sight/seed3/rl_ep00480.pt",
+    "bytes": 72390255,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "lift",
+    "method": "sight",
+    "seed": "3",
+    "episode": 500,
+    "hf_path": "lift/sight/seed3/rl_ep00500.pt",
+    "bytes": 72390255,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "lift",
+    "method": "sight",
+    "seed": "4",
+    "episode": 440,
+    "hf_path": "lift/sight/seed4/rl_ep00440.pt",
+    "bytes": 72390255,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "lift",
+    "method": "sight",
+    "seed": "4",
+    "episode": 460,
+    "hf_path": "lift/sight/seed4/rl_ep00460.pt",
+    "bytes": 72390255,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "lift",
+    "method": "sight",
+    "seed": "4",
+    "episode": 480,
+    "hf_path": "lift/sight/seed4/rl_ep00480.pt",
+    "bytes": 72390255,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "lift",
+    "method": "sight",
+    "seed": "4",
+    "episode": 500,
+    "hf_path": "lift/sight/seed4/rl_ep00500.pt",
+    "bytes": 72390255,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "charger",
+    "method": "rlt",
+    "seed": "0",
+    "episode": 440,
+    "hf_path": "charger/rlt/seed0/rl_ep00440.pt",
+    "bytes": 36919739,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "charger",
+    "method": "rlt",
+    "seed": "0",
+    "episode": 460,
+    "hf_path": "charger/rlt/seed0/rl_ep00460.pt",
+    "bytes": 36919739,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "charger",
+    "method": "rlt",
+    "seed": "0",
+    "episode": 480,
+    "hf_path": "charger/rlt/seed0/rl_ep00480.pt",
+    "bytes": 36919739,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "charger",
+    "method": "rlt",
+    "seed": "0",
+    "episode": 500,
+    "hf_path": "charger/rlt/seed0/rl_ep00500.pt",
+    "bytes": 36919739,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "charger",
+    "method": "rlt",
+    "seed": "1",
+    "episode": 440,
+    "hf_path": "charger/rlt/seed1/rl_ep00440.pt",
+    "bytes": 36919739,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "charger",
+    "method": "rlt",
+    "seed": "1",
+    "episode": 460,
+    "hf_path": "charger/rlt/seed1/rl_ep00460.pt",
+    "bytes": 36919739,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "charger",
+    "method": "rlt",
+    "seed": "1",
+    "episode": 480,
+    "hf_path": "charger/rlt/seed1/rl_ep00480.pt",
+    "bytes": 36919739,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "charger",
+    "method": "rlt",
+    "seed": "1",
+    "episode": 500,
+    "hf_path": "charger/rlt/seed1/rl_ep00500.pt",
+    "bytes": 36919739,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "charger",
+    "method": "rlt",
+    "seed": "2",
+    "episode": 440,
+    "hf_path": "charger/rlt/seed2/rl_ep00440.pt",
+    "bytes": 36919739,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "charger",
+    "method": "rlt",
+    "seed": "2",
+    "episode": 460,
+    "hf_path": "charger/rlt/seed2/rl_ep00460.pt",
+    "bytes": 36919739,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "charger",
+    "method": "rlt",
+    "seed": "2",
+    "episode": 480,
+    "hf_path": "charger/rlt/seed2/rl_ep00480.pt",
+    "bytes": 36919739,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "charger",
+    "method": "rlt",
+    "seed": "2",
+    "episode": 500,
+    "hf_path": "charger/rlt/seed2/rl_ep00500.pt",
+    "bytes": 36919739,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "charger",
+    "method": "rlt",
+    "seed": "3",
+    "episode": 440,
+    "hf_path": "charger/rlt/seed3/rl_ep00440.pt",
+    "bytes": 36919739,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "charger",
+    "method": "rlt",
+    "seed": "3",
+    "episode": 460,
+    "hf_path": "charger/rlt/seed3/rl_ep00460.pt",
+    "bytes": 36919739,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "charger",
+    "method": "rlt",
+    "seed": "3",
+    "episode": 480,
+    "hf_path": "charger/rlt/seed3/rl_ep00480.pt",
+    "bytes": 36919739,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "charger",
+    "method": "rlt",
+    "seed": "3",
+    "episode": 500,
+    "hf_path": "charger/rlt/seed3/rl_ep00500.pt",
+    "bytes": 36919739,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "charger",
+    "method": "rlt",
+    "seed": "4",
+    "episode": 440,
+    "hf_path": "charger/rlt/seed4/rl_ep00440.pt",
+    "bytes": 36919739,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "charger",
+    "method": "rlt",
+    "seed": "4",
+    "episode": 460,
+    "hf_path": "charger/rlt/seed4/rl_ep00460.pt",
+    "bytes": 36919739,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "charger",
+    "method": "rlt",
+    "seed": "4",
+    "episode": 480,
+    "hf_path": "charger/rlt/seed4/rl_ep00480.pt",
+    "bytes": 36919739,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "charger",
+    "method": "rlt",
+    "seed": "4",
+    "episode": 500,
+    "hf_path": "charger/rlt/seed4/rl_ep00500.pt",
+    "bytes": 36919739,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "charger",
+    "method": "sight",
+    "seed": "0",
+    "episode": 440,
+    "hf_path": "charger/sight/seed0/rl_ep00440.pt",
+    "bytes": 72390319,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "charger",
+    "method": "sight",
+    "seed": "0",
+    "episode": 460,
+    "hf_path": "charger/sight/seed0/rl_ep00460.pt",
+    "bytes": 72390319,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "charger",
+    "method": "sight",
+    "seed": "0",
+    "episode": 480,
+    "hf_path": "charger/sight/seed0/rl_ep00480.pt",
+    "bytes": 72390319,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "charger",
+    "method": "sight",
+    "seed": "0",
+    "episode": 500,
+    "hf_path": "charger/sight/seed0/rl_ep00500.pt",
+    "bytes": 72390319,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "charger",
+    "method": "sight",
+    "seed": "1",
+    "episode": 440,
+    "hf_path": "charger/sight/seed1/rl_ep00440.pt",
+    "bytes": 72390319,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "charger",
+    "method": "sight",
+    "seed": "1",
+    "episode": 460,
+    "hf_path": "charger/sight/seed1/rl_ep00460.pt",
+    "bytes": 72390319,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "charger",
+    "method": "sight",
+    "seed": "1",
+    "episode": 480,
+    "hf_path": "charger/sight/seed1/rl_ep00480.pt",
+    "bytes": 72390319,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "charger",
+    "method": "sight",
+    "seed": "1",
+    "episode": 500,
+    "hf_path": "charger/sight/seed1/rl_ep00500.pt",
+    "bytes": 72390319,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "charger",
+    "method": "sight",
+    "seed": "2",
+    "episode": 440,
+    "hf_path": "charger/sight/seed2/rl_ep00440.pt",
+    "bytes": 72390319,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "charger",
+    "method": "sight",
+    "seed": "2",
+    "episode": 460,
+    "hf_path": "charger/sight/seed2/rl_ep00460.pt",
+    "bytes": 72390319,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "charger",
+    "method": "sight",
+    "seed": "2",
+    "episode": 480,
+    "hf_path": "charger/sight/seed2/rl_ep00480.pt",
+    "bytes": 72390319,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "charger",
+    "method": "sight",
+    "seed": "2",
+    "episode": 500,
+    "hf_path": "charger/sight/seed2/rl_ep00500.pt",
+    "bytes": 72390319,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "charger",
+    "method": "sight",
+    "seed": "3",
+    "episode": 440,
+    "hf_path": "charger/sight/seed3/rl_ep00440.pt",
+    "bytes": 72390319,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "charger",
+    "method": "sight",
+    "seed": "3",
+    "episode": 460,
+    "hf_path": "charger/sight/seed3/rl_ep00460.pt",
+    "bytes": 72390319,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "charger",
+    "method": "sight",
+    "seed": "3",
+    "episode": 480,
+    "hf_path": "charger/sight/seed3/rl_ep00480.pt",
+    "bytes": 72390319,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "charger",
+    "method": "sight",
+    "seed": "3",
+    "episode": 500,
+    "hf_path": "charger/sight/seed3/rl_ep00500.pt",
+    "bytes": 72390319,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "charger",
+    "method": "sight",
+    "seed": "4",
+    "episode": 440,
+    "hf_path": "charger/sight/seed4/rl_ep00440.pt",
+    "bytes": 72390319,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "charger",
+    "method": "sight",
+    "seed": "4",
+    "episode": 460,
+    "hf_path": "charger/sight/seed4/rl_ep00460.pt",
+    "bytes": 72390319,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "charger",
+    "method": "sight",
+    "seed": "4",
+    "episode": 480,
+    "hf_path": "charger/sight/seed4/rl_ep00480.pt",
+    "bytes": 72390319,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "charger",
+    "method": "sight",
+    "seed": "4",
+    "episode": 500,
+    "hf_path": "charger/sight/seed4/rl_ep00500.pt",
+    "bytes": 72390319,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "peg",
+    "method": "pd",
+    "seed": 0,
+    "episode": 440,
+    "hf_path": "peg/pd/seed0/rl_ep00440.pt",
+    "bytes": 33068932,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "peg",
+    "method": "pd",
+    "seed": 0,
+    "episode": 460,
+    "hf_path": "peg/pd/seed0/rl_ep00460.pt",
+    "bytes": 33068932,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "peg",
+    "method": "pd",
+    "seed": 0,
+    "episode": 480,
+    "hf_path": "peg/pd/seed0/rl_ep00480.pt",
+    "bytes": 33068932,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "peg",
+    "method": "pd",
+    "seed": 0,
+    "episode": 500,
+    "hf_path": "peg/pd/seed0/rl_ep00500.pt",
+    "bytes": 33068932,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "peg",
+    "method": "pld",
+    "seed": 0,
+    "episode": 440,
+    "hf_path": "peg/pld/seed0/rl_ep00440.pt",
+    "bytes": 33317700,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "peg",
+    "method": "pld",
+    "seed": 0,
+    "episode": 460,
+    "hf_path": "peg/pld/seed0/rl_ep00460.pt",
+    "bytes": 33317700,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "peg",
+    "method": "pld",
+    "seed": 0,
+    "episode": 480,
+    "hf_path": "peg/pld/seed0/rl_ep00480.pt",
+    "bytes": 33317700,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "peg",
+    "method": "pld",
+    "seed": 0,
+    "episode": 500,
+    "hf_path": "peg/pld/seed0/rl_ep00500.pt",
+    "bytes": 33317700,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "peg",
+    "method": "pd",
+    "seed": 1,
+    "episode": 440,
+    "hf_path": "peg/pd/seed1/rl_ep00440.pt",
+    "bytes": 33068932,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "peg",
+    "method": "pd",
+    "seed": 1,
+    "episode": 460,
+    "hf_path": "peg/pd/seed1/rl_ep00460.pt",
+    "bytes": 33068932,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "peg",
+    "method": "pd",
+    "seed": 1,
+    "episode": 480,
+    "hf_path": "peg/pd/seed1/rl_ep00480.pt",
+    "bytes": 33068932,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "peg",
+    "method": "pd",
+    "seed": 1,
+    "episode": 500,
+    "hf_path": "peg/pd/seed1/rl_ep00500.pt",
+    "bytes": 33068932,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "peg",
+    "method": "pld",
+    "seed": 1,
+    "episode": 440,
+    "hf_path": "peg/pld/seed1/rl_ep00440.pt",
+    "bytes": 33317700,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "peg",
+    "method": "pld",
+    "seed": 1,
+    "episode": 460,
+    "hf_path": "peg/pld/seed1/rl_ep00460.pt",
+    "bytes": 33317700,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "peg",
+    "method": "pld",
+    "seed": 1,
+    "episode": 480,
+    "hf_path": "peg/pld/seed1/rl_ep00480.pt",
+    "bytes": 33317700,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "peg",
+    "method": "pld",
+    "seed": 1,
+    "episode": 500,
+    "hf_path": "peg/pld/seed1/rl_ep00500.pt",
+    "bytes": 33317700,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "peg",
+    "method": "pd",
+    "seed": 2,
+    "episode": 440,
+    "hf_path": "peg/pd/seed2/rl_ep00440.pt",
+    "bytes": 33068932,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "peg",
+    "method": "pd",
+    "seed": 2,
+    "episode": 460,
+    "hf_path": "peg/pd/seed2/rl_ep00460.pt",
+    "bytes": 33068932,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "peg",
+    "method": "pd",
+    "seed": 2,
+    "episode": 480,
+    "hf_path": "peg/pd/seed2/rl_ep00480.pt",
+    "bytes": 33068932,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "peg",
+    "method": "pd",
+    "seed": 2,
+    "episode": 500,
+    "hf_path": "peg/pd/seed2/rl_ep00500.pt",
+    "bytes": 33068932,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "peg",
+    "method": "pld",
+    "seed": 2,
+    "episode": 440,
+    "hf_path": "peg/pld/seed2/rl_ep00440.pt",
+    "bytes": 33317700,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "peg",
+    "method": "pld",
+    "seed": 2,
+    "episode": 460,
+    "hf_path": "peg/pld/seed2/rl_ep00460.pt",
+    "bytes": 33317700,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "peg",
+    "method": "pld",
+    "seed": 2,
+    "episode": 480,
+    "hf_path": "peg/pld/seed2/rl_ep00480.pt",
+    "bytes": 33317700,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "peg",
+    "method": "pld",
+    "seed": 2,
+    "episode": 500,
+    "hf_path": "peg/pld/seed2/rl_ep00500.pt",
+    "bytes": 33317700,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "peg",
+    "method": "pd",
+    "seed": 3,
+    "episode": 440,
+    "hf_path": "peg/pd/seed3/rl_ep00440.pt",
+    "bytes": 33068932,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "peg",
+    "method": "pd",
+    "seed": 3,
+    "episode": 460,
+    "hf_path": "peg/pd/seed3/rl_ep00460.pt",
+    "bytes": 33068932,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "peg",
+    "method": "pd",
+    "seed": 3,
+    "episode": 480,
+    "hf_path": "peg/pd/seed3/rl_ep00480.pt",
+    "bytes": 33068932,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "peg",
+    "method": "pd",
+    "seed": 3,
+    "episode": 500,
+    "hf_path": "peg/pd/seed3/rl_ep00500.pt",
+    "bytes": 33068932,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "peg",
+    "method": "pld",
+    "seed": 3,
+    "episode": 440,
+    "hf_path": "peg/pld/seed3/rl_ep00440.pt",
+    "bytes": 33317700,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "peg",
+    "method": "pld",
+    "seed": 3,
+    "episode": 460,
+    "hf_path": "peg/pld/seed3/rl_ep00460.pt",
+    "bytes": 33317700,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "peg",
+    "method": "pld",
+    "seed": 3,
+    "episode": 480,
+    "hf_path": "peg/pld/seed3/rl_ep00480.pt",
+    "bytes": 33317700,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "peg",
+    "method": "pld",
+    "seed": 3,
+    "episode": 500,
+    "hf_path": "peg/pld/seed3/rl_ep00500.pt",
+    "bytes": 33317700,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "peg",
+    "method": "pd",
+    "seed": 4,
+    "episode": 440,
+    "hf_path": "peg/pd/seed4/rl_ep00440.pt",
+    "bytes": 33068932,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "peg",
+    "method": "pd",
+    "seed": 4,
+    "episode": 460,
+    "hf_path": "peg/pd/seed4/rl_ep00460.pt",
+    "bytes": 33068932,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "peg",
+    "method": "pd",
+    "seed": 4,
+    "episode": 480,
+    "hf_path": "peg/pd/seed4/rl_ep00480.pt",
+    "bytes": 33068932,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "peg",
+    "method": "pd",
+    "seed": 4,
+    "episode": 500,
+    "hf_path": "peg/pd/seed4/rl_ep00500.pt",
+    "bytes": 33068932,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "peg",
+    "method": "pld",
+    "seed": 4,
+    "episode": 440,
+    "hf_path": "peg/pld/seed4/rl_ep00440.pt",
+    "bytes": 33317700,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "peg",
+    "method": "pld",
+    "seed": 4,
+    "episode": 460,
+    "hf_path": "peg/pld/seed4/rl_ep00460.pt",
+    "bytes": 33317700,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "peg",
+    "method": "pld",
+    "seed": 4,
+    "episode": 480,
+    "hf_path": "peg/pld/seed4/rl_ep00480.pt",
+    "bytes": 33317700,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "peg",
+    "method": "pld",
+    "seed": 4,
+    "episode": 500,
+    "hf_path": "peg/pld/seed4/rl_ep00500.pt",
+    "bytes": 33317700,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "kit",
+    "method": "pd",
+    "seed": 0,
+    "episode": 440,
+    "hf_path": "kit/pd/seed0/rl_ep00440.pt",
+    "bytes": 33070020,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "kit",
+    "method": "pd",
+    "seed": 0,
+    "episode": 460,
+    "hf_path": "kit/pd/seed0/rl_ep00460.pt",
+    "bytes": 33070020,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "kit",
+    "method": "pd",
+    "seed": 0,
+    "episode": 480,
+    "hf_path": "kit/pd/seed0/rl_ep00480.pt",
+    "bytes": 33070020,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "kit",
+    "method": "pd",
+    "seed": 0,
+    "episode": 500,
+    "hf_path": "kit/pd/seed0/rl_ep00500.pt",
+    "bytes": 33070020,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "kit",
+    "method": "pld",
+    "seed": 0,
+    "episode": 440,
+    "hf_path": "kit/pld/seed0/rl_ep00440.pt",
+    "bytes": 33318212,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "kit",
+    "method": "pld",
+    "seed": 0,
+    "episode": 460,
+    "hf_path": "kit/pld/seed0/rl_ep00460.pt",
+    "bytes": 33318212,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "kit",
+    "method": "pld",
+    "seed": 0,
+    "episode": 480,
+    "hf_path": "kit/pld/seed0/rl_ep00480.pt",
+    "bytes": 33318212,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "kit",
+    "method": "pld",
+    "seed": 0,
+    "episode": 500,
+    "hf_path": "kit/pld/seed0/rl_ep00500.pt",
+    "bytes": 33318212,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "kit",
+    "method": "pd",
+    "seed": 1,
+    "episode": 440,
+    "hf_path": "kit/pd/seed1/rl_ep00440.pt",
+    "bytes": 33070020,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "kit",
+    "method": "pd",
+    "seed": 1,
+    "episode": 460,
+    "hf_path": "kit/pd/seed1/rl_ep00460.pt",
+    "bytes": 33070020,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "kit",
+    "method": "pd",
+    "seed": 1,
+    "episode": 480,
+    "hf_path": "kit/pd/seed1/rl_ep00480.pt",
+    "bytes": 33070020,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "kit",
+    "method": "pd",
+    "seed": 1,
+    "episode": 500,
+    "hf_path": "kit/pd/seed1/rl_ep00500.pt",
+    "bytes": 33070020,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "kit",
+    "method": "pld",
+    "seed": 1,
+    "episode": 440,
+    "hf_path": "kit/pld/seed1/rl_ep00440.pt",
+    "bytes": 33318212,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "kit",
+    "method": "pld",
+    "seed": 1,
+    "episode": 460,
+    "hf_path": "kit/pld/seed1/rl_ep00460.pt",
+    "bytes": 33318212,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "kit",
+    "method": "pld",
+    "seed": 1,
+    "episode": 480,
+    "hf_path": "kit/pld/seed1/rl_ep00480.pt",
+    "bytes": 33318212,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "kit",
+    "method": "pld",
+    "seed": 1,
+    "episode": 500,
+    "hf_path": "kit/pld/seed1/rl_ep00500.pt",
+    "bytes": 33318212,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "kit",
+    "method": "pd",
+    "seed": 2,
+    "episode": 440,
+    "hf_path": "kit/pd/seed2/rl_ep00440.pt",
+    "bytes": 33070020,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "kit",
+    "method": "pd",
+    "seed": 2,
+    "episode": 460,
+    "hf_path": "kit/pd/seed2/rl_ep00460.pt",
+    "bytes": 33070020,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "kit",
+    "method": "pd",
+    "seed": 2,
+    "episode": 480,
+    "hf_path": "kit/pd/seed2/rl_ep00480.pt",
+    "bytes": 33070020,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "kit",
+    "method": "pd",
+    "seed": 2,
+    "episode": 500,
+    "hf_path": "kit/pd/seed2/rl_ep00500.pt",
+    "bytes": 33070020,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "kit",
+    "method": "pld",
+    "seed": 2,
+    "episode": 440,
+    "hf_path": "kit/pld/seed2/rl_ep00440.pt",
+    "bytes": 33318212,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "kit",
+    "method": "pld",
+    "seed": 2,
+    "episode": 460,
+    "hf_path": "kit/pld/seed2/rl_ep00460.pt",
+    "bytes": 33318212,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "kit",
+    "method": "pld",
+    "seed": 2,
+    "episode": 480,
+    "hf_path": "kit/pld/seed2/rl_ep00480.pt",
+    "bytes": 33318212,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "kit",
+    "method": "pld",
+    "seed": 2,
+    "episode": 500,
+    "hf_path": "kit/pld/seed2/rl_ep00500.pt",
+    "bytes": 33318212,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "kit",
+    "method": "pd",
+    "seed": 3,
+    "episode": 440,
+    "hf_path": "kit/pd/seed3/rl_ep00440.pt",
+    "bytes": 33070084,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "kit",
+    "method": "pd",
+    "seed": 3,
+    "episode": 460,
+    "hf_path": "kit/pd/seed3/rl_ep00460.pt",
+    "bytes": 33070084,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "kit",
+    "method": "pd",
+    "seed": 3,
+    "episode": 480,
+    "hf_path": "kit/pd/seed3/rl_ep00480.pt",
+    "bytes": 33070084,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "kit",
+    "method": "pd",
+    "seed": 3,
+    "episode": 500,
+    "hf_path": "kit/pd/seed3/rl_ep00500.pt",
+    "bytes": 33070084,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "kit",
+    "method": "pld",
+    "seed": 3,
+    "episode": 440,
+    "hf_path": "kit/pld/seed3/rl_ep00440.pt",
+    "bytes": 33318212,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "kit",
+    "method": "pld",
+    "seed": 3,
+    "episode": 460,
+    "hf_path": "kit/pld/seed3/rl_ep00460.pt",
+    "bytes": 33318212,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "kit",
+    "method": "pld",
+    "seed": 3,
+    "episode": 480,
+    "hf_path": "kit/pld/seed3/rl_ep00480.pt",
+    "bytes": 33318212,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "kit",
+    "method": "pld",
+    "seed": 3,
+    "episode": 500,
+    "hf_path": "kit/pld/seed3/rl_ep00500.pt",
+    "bytes": 33318212,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "kit",
+    "method": "pd",
+    "seed": 4,
+    "episode": 440,
+    "hf_path": "kit/pd/seed4/rl_ep00440.pt",
+    "bytes": 33070084,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "kit",
+    "method": "pd",
+    "seed": 4,
+    "episode": 460,
+    "hf_path": "kit/pd/seed4/rl_ep00460.pt",
+    "bytes": 33070084,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "kit",
+    "method": "pd",
+    "seed": 4,
+    "episode": 480,
+    "hf_path": "kit/pd/seed4/rl_ep00480.pt",
+    "bytes": 33070084,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "kit",
+    "method": "pd",
+    "seed": 4,
+    "episode": 500,
+    "hf_path": "kit/pd/seed4/rl_ep00500.pt",
+    "bytes": 33070084,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "kit",
+    "method": "pld",
+    "seed": 4,
+    "episode": 440,
+    "hf_path": "kit/pld/seed4/rl_ep00440.pt",
+    "bytes": 33318212,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "kit",
+    "method": "pld",
+    "seed": 4,
+    "episode": 460,
+    "hf_path": "kit/pld/seed4/rl_ep00460.pt",
+    "bytes": 33318212,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "kit",
+    "method": "pld",
+    "seed": 4,
+    "episode": 480,
+    "hf_path": "kit/pld/seed4/rl_ep00480.pt",
+    "bytes": 33318212,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "kit",
+    "method": "pld",
+    "seed": 4,
+    "episode": 500,
+    "hf_path": "kit/pld/seed4/rl_ep00500.pt",
+    "bytes": 33318212,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "lift",
+    "method": "pd",
+    "seed": 0,
+    "episode": 440,
+    "hf_path": "lift/pd/seed0/rl_ep00440.pt",
+    "bytes": 46046404,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "lift",
+    "method": "pd",
+    "seed": 0,
+    "episode": 460,
+    "hf_path": "lift/pd/seed0/rl_ep00460.pt",
+    "bytes": 46046404,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "lift",
+    "method": "pd",
+    "seed": 0,
+    "episode": 480,
+    "hf_path": "lift/pd/seed0/rl_ep00480.pt",
+    "bytes": 46046404,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "lift",
+    "method": "pd",
+    "seed": 0,
+    "episode": 500,
+    "hf_path": "lift/pd/seed0/rl_ep00500.pt",
+    "bytes": 46046404,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "lift",
+    "method": "pld",
+    "seed": 0,
+    "episode": 440,
+    "hf_path": "lift/pld/seed0/rl_ep00440.pt",
+    "bytes": 46294148,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "lift",
+    "method": "pld",
+    "seed": 0,
+    "episode": 460,
+    "hf_path": "lift/pld/seed0/rl_ep00460.pt",
+    "bytes": 46294148,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "lift",
+    "method": "pld",
+    "seed": 0,
+    "episode": 480,
+    "hf_path": "lift/pld/seed0/rl_ep00480.pt",
+    "bytes": 46294148,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "lift",
+    "method": "pld",
+    "seed": 0,
+    "episode": 500,
+    "hf_path": "lift/pld/seed0/rl_ep00500.pt",
+    "bytes": 46294148,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "lift",
+    "method": "pd",
+    "seed": 1,
+    "episode": 440,
+    "hf_path": "lift/pd/seed1/rl_ep00440.pt",
+    "bytes": 46046404,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "lift",
+    "method": "pd",
+    "seed": 1,
+    "episode": 460,
+    "hf_path": "lift/pd/seed1/rl_ep00460.pt",
+    "bytes": 46046404,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "lift",
+    "method": "pd",
+    "seed": 1,
+    "episode": 480,
+    "hf_path": "lift/pd/seed1/rl_ep00480.pt",
+    "bytes": 46046404,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "lift",
+    "method": "pd",
+    "seed": 1,
+    "episode": 500,
+    "hf_path": "lift/pd/seed1/rl_ep00500.pt",
+    "bytes": 46046404,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "lift",
+    "method": "pld",
+    "seed": 1,
+    "episode": 440,
+    "hf_path": "lift/pld/seed1/rl_ep00440.pt",
+    "bytes": 46294148,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "lift",
+    "method": "pld",
+    "seed": 1,
+    "episode": 460,
+    "hf_path": "lift/pld/seed1/rl_ep00460.pt",
+    "bytes": 46294148,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "lift",
+    "method": "pld",
+    "seed": 1,
+    "episode": 480,
+    "hf_path": "lift/pld/seed1/rl_ep00480.pt",
+    "bytes": 46294148,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "lift",
+    "method": "pld",
+    "seed": 1,
+    "episode": 500,
+    "hf_path": "lift/pld/seed1/rl_ep00500.pt",
+    "bytes": 46294148,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "lift",
+    "method": "pd",
+    "seed": 2,
+    "episode": 440,
+    "hf_path": "lift/pd/seed2/rl_ep00440.pt",
+    "bytes": 46046404,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "lift",
+    "method": "pd",
+    "seed": 2,
+    "episode": 460,
+    "hf_path": "lift/pd/seed2/rl_ep00460.pt",
+    "bytes": 46046404,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "lift",
+    "method": "pd",
+    "seed": 2,
+    "episode": 480,
+    "hf_path": "lift/pd/seed2/rl_ep00480.pt",
+    "bytes": 46046404,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "lift",
+    "method": "pd",
+    "seed": 2,
+    "episode": 500,
+    "hf_path": "lift/pd/seed2/rl_ep00500.pt",
+    "bytes": 46046404,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "lift",
+    "method": "pld",
+    "seed": 2,
+    "episode": 440,
+    "hf_path": "lift/pld/seed2/rl_ep00440.pt",
+    "bytes": 46294148,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "lift",
+    "method": "pld",
+    "seed": 2,
+    "episode": 460,
+    "hf_path": "lift/pld/seed2/rl_ep00460.pt",
+    "bytes": 46294148,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "lift",
+    "method": "pld",
+    "seed": 2,
+    "episode": 480,
+    "hf_path": "lift/pld/seed2/rl_ep00480.pt",
+    "bytes": 46294148,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "lift",
+    "method": "pld",
+    "seed": 2,
+    "episode": 500,
+    "hf_path": "lift/pld/seed2/rl_ep00500.pt",
+    "bytes": 46294148,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "lift",
+    "method": "pd",
+    "seed": 3,
+    "episode": 440,
+    "hf_path": "lift/pd/seed3/rl_ep00440.pt",
+    "bytes": 46046468,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "lift",
+    "method": "pd",
+    "seed": 3,
+    "episode": 460,
+    "hf_path": "lift/pd/seed3/rl_ep00460.pt",
+    "bytes": 46046468,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "lift",
+    "method": "pd",
+    "seed": 3,
+    "episode": 480,
+    "hf_path": "lift/pd/seed3/rl_ep00480.pt",
+    "bytes": 46046468,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "lift",
+    "method": "pd",
+    "seed": 3,
+    "episode": 500,
+    "hf_path": "lift/pd/seed3/rl_ep00500.pt",
+    "bytes": 46046468,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "lift",
+    "method": "pld",
+    "seed": 3,
+    "episode": 440,
+    "hf_path": "lift/pld/seed3/rl_ep00440.pt",
+    "bytes": 46294148,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "lift",
+    "method": "pld",
+    "seed": 3,
+    "episode": 460,
+    "hf_path": "lift/pld/seed3/rl_ep00460.pt",
+    "bytes": 46294148,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "lift",
+    "method": "pld",
+    "seed": 3,
+    "episode": 480,
+    "hf_path": "lift/pld/seed3/rl_ep00480.pt",
+    "bytes": 46294148,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "lift",
+    "method": "pld",
+    "seed": 3,
+    "episode": 500,
+    "hf_path": "lift/pld/seed3/rl_ep00500.pt",
+    "bytes": 46294148,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "lift",
+    "method": "pd",
+    "seed": 4,
+    "episode": 440,
+    "hf_path": "lift/pd/seed4/rl_ep00440.pt",
+    "bytes": 46046468,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "lift",
+    "method": "pd",
+    "seed": 4,
+    "episode": 460,
+    "hf_path": "lift/pd/seed4/rl_ep00460.pt",
+    "bytes": 46046468,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "lift",
+    "method": "pd",
+    "seed": 4,
+    "episode": 480,
+    "hf_path": "lift/pd/seed4/rl_ep00480.pt",
+    "bytes": 46046468,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "lift",
+    "method": "pd",
+    "seed": 4,
+    "episode": 500,
+    "hf_path": "lift/pd/seed4/rl_ep00500.pt",
+    "bytes": 46046468,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "lift",
+    "method": "pld",
+    "seed": 4,
+    "episode": 440,
+    "hf_path": "lift/pld/seed4/rl_ep00440.pt",
+    "bytes": 46294148,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "lift",
+    "method": "pld",
+    "seed": 4,
+    "episode": 460,
+    "hf_path": "lift/pld/seed4/rl_ep00460.pt",
+    "bytes": 46294148,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "lift",
+    "method": "pld",
+    "seed": 4,
+    "episode": 480,
+    "hf_path": "lift/pld/seed4/rl_ep00480.pt",
+    "bytes": 46294148,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "lift",
+    "method": "pld",
+    "seed": 4,
+    "episode": 500,
+    "hf_path": "lift/pld/seed4/rl_ep00500.pt",
+    "bytes": 46294148,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "charger",
+    "method": "pd",
+    "seed": 0,
+    "episode": 440,
+    "hf_path": "charger/pd/seed0/rl_ep00440.pt",
+    "bytes": 46046084,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "charger",
+    "method": "pd",
+    "seed": 0,
+    "episode": 460,
+    "hf_path": "charger/pd/seed0/rl_ep00460.pt",
+    "bytes": 46046084,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "charger",
+    "method": "pd",
+    "seed": 0,
+    "episode": 480,
+    "hf_path": "charger/pd/seed0/rl_ep00480.pt",
+    "bytes": 46046084,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "charger",
+    "method": "pd",
+    "seed": 0,
+    "episode": 500,
+    "hf_path": "charger/pd/seed0/rl_ep00500.pt",
+    "bytes": 46046084,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "charger",
+    "method": "pld",
+    "seed": 0,
+    "episode": 440,
+    "hf_path": "charger/pld/seed0/rl_ep00440.pt",
+    "bytes": 46294980,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "charger",
+    "method": "pld",
+    "seed": 0,
+    "episode": 460,
+    "hf_path": "charger/pld/seed0/rl_ep00460.pt",
+    "bytes": 46294980,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "charger",
+    "method": "pld",
+    "seed": 0,
+    "episode": 480,
+    "hf_path": "charger/pld/seed0/rl_ep00480.pt",
+    "bytes": 46294980,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "charger",
+    "method": "pld",
+    "seed": 0,
+    "episode": 500,
+    "hf_path": "charger/pld/seed0/rl_ep00500.pt",
+    "bytes": 46294980,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "charger",
+    "method": "pd",
+    "seed": 1,
+    "episode": 440,
+    "hf_path": "charger/pd/seed1/rl_ep00440.pt",
+    "bytes": 46046084,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "charger",
+    "method": "pd",
+    "seed": 1,
+    "episode": 460,
+    "hf_path": "charger/pd/seed1/rl_ep00460.pt",
+    "bytes": 46046084,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "charger",
+    "method": "pd",
+    "seed": 1,
+    "episode": 480,
+    "hf_path": "charger/pd/seed1/rl_ep00480.pt",
+    "bytes": 46046084,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "charger",
+    "method": "pd",
+    "seed": 1,
+    "episode": 500,
+    "hf_path": "charger/pd/seed1/rl_ep00500.pt",
+    "bytes": 46046084,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "charger",
+    "method": "pld",
+    "seed": 1,
+    "episode": 440,
+    "hf_path": "charger/pld/seed1/rl_ep00440.pt",
+    "bytes": 46294980,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "charger",
+    "method": "pld",
+    "seed": 1,
+    "episode": 460,
+    "hf_path": "charger/pld/seed1/rl_ep00460.pt",
+    "bytes": 46294980,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "charger",
+    "method": "pld",
+    "seed": 1,
+    "episode": 480,
+    "hf_path": "charger/pld/seed1/rl_ep00480.pt",
+    "bytes": 46294980,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "charger",
+    "method": "pld",
+    "seed": 1,
+    "episode": 500,
+    "hf_path": "charger/pld/seed1/rl_ep00500.pt",
+    "bytes": 46294980,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "charger",
+    "method": "pd",
+    "seed": 2,
+    "episode": 440,
+    "hf_path": "charger/pd/seed2/rl_ep00440.pt",
+    "bytes": 46046084,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "charger",
+    "method": "pd",
+    "seed": 2,
+    "episode": 460,
+    "hf_path": "charger/pd/seed2/rl_ep00460.pt",
+    "bytes": 46046084,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "charger",
+    "method": "pd",
+    "seed": 2,
+    "episode": 480,
+    "hf_path": "charger/pd/seed2/rl_ep00480.pt",
+    "bytes": 46046084,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "charger",
+    "method": "pd",
+    "seed": 2,
+    "episode": 500,
+    "hf_path": "charger/pd/seed2/rl_ep00500.pt",
+    "bytes": 46046084,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "charger",
+    "method": "pld",
+    "seed": 2,
+    "episode": 440,
+    "hf_path": "charger/pld/seed2/rl_ep00440.pt",
+    "bytes": 46294980,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "charger",
+    "method": "pld",
+    "seed": 2,
+    "episode": 460,
+    "hf_path": "charger/pld/seed2/rl_ep00460.pt",
+    "bytes": 46294980,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "charger",
+    "method": "pld",
+    "seed": 2,
+    "episode": 480,
+    "hf_path": "charger/pld/seed2/rl_ep00480.pt",
+    "bytes": 46294980,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "charger",
+    "method": "pld",
+    "seed": 2,
+    "episode": 500,
+    "hf_path": "charger/pld/seed2/rl_ep00500.pt",
+    "bytes": 46294980,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "charger",
+    "method": "pd",
+    "seed": 3,
+    "episode": 440,
+    "hf_path": "charger/pd/seed3/rl_ep00440.pt",
+    "bytes": 46046084,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "charger",
+    "method": "pd",
+    "seed": 3,
+    "episode": 460,
+    "hf_path": "charger/pd/seed3/rl_ep00460.pt",
+    "bytes": 46046084,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "charger",
+    "method": "pd",
+    "seed": 3,
+    "episode": 480,
+    "hf_path": "charger/pd/seed3/rl_ep00480.pt",
+    "bytes": 46046084,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "charger",
+    "method": "pd",
+    "seed": 3,
+    "episode": 500,
+    "hf_path": "charger/pd/seed3/rl_ep00500.pt",
+    "bytes": 46046084,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "charger",
+    "method": "pld",
+    "seed": 3,
+    "episode": 440,
+    "hf_path": "charger/pld/seed3/rl_ep00440.pt",
+    "bytes": 46294980,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "charger",
+    "method": "pld",
+    "seed": 3,
+    "episode": 460,
+    "hf_path": "charger/pld/seed3/rl_ep00460.pt",
+    "bytes": 46294980,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "charger",
+    "method": "pld",
+    "seed": 3,
+    "episode": 480,
+    "hf_path": "charger/pld/seed3/rl_ep00480.pt",
+    "bytes": 46294980,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "charger",
+    "method": "pld",
+    "seed": 3,
+    "episode": 500,
+    "hf_path": "charger/pld/seed3/rl_ep00500.pt",
+    "bytes": 46294980,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "charger",
+    "method": "pd",
+    "seed": 4,
+    "episode": 440,
+    "hf_path": "charger/pd/seed4/rl_ep00440.pt",
+    "bytes": 46046084,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "charger",
+    "method": "pd",
+    "seed": 4,
+    "episode": 460,
+    "hf_path": "charger/pd/seed4/rl_ep00460.pt",
+    "bytes": 46046084,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "charger",
+    "method": "pd",
+    "seed": 4,
+    "episode": 480,
+    "hf_path": "charger/pd/seed4/rl_ep00480.pt",
+    "bytes": 46046084,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "charger",
+    "method": "pd",
+    "seed": 4,
+    "episode": 500,
+    "hf_path": "charger/pd/seed4/rl_ep00500.pt",
+    "bytes": 46046084,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "charger",
+    "method": "pld",
+    "seed": 4,
+    "episode": 440,
+    "hf_path": "charger/pld/seed4/rl_ep00440.pt",
+    "bytes": 46294980,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "charger",
+    "method": "pld",
+    "seed": 4,
+    "episode": 460,
+    "hf_path": "charger/pld/seed4/rl_ep00460.pt",
+    "bytes": 46294980,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "charger",
+    "method": "pld",
+    "seed": 4,
+    "episode": 480,
+    "hf_path": "charger/pld/seed4/rl_ep00480.pt",
+    "bytes": 46294980,
+    "sha256": ""
+  },
+  {
+    "kind": "rl",
+    "task": "charger",
+    "method": "pld",
+    "seed": 4,
+    "episode": 500,
+    "hf_path": "charger/pld/seed4/rl_ep00500.pt",
+    "bytes": 46294980,
+    "sha256": ""
+  },
+  {
+    "kind": "tokenizer",
+    "task": "shared",
+    "method": "shared",
+    "seed": "",
+    "episode": "",
+    "hf_path": "shared/paligemma_tokenizer.model",
+    "bytes": 4264023,
+    "sha256": ""
+  }
+]

@@ -1,0 +1,41 @@
+{
+  "config_name": "pi05_maniskill_full_centeredpeg_joint_recovery100x4",
+  "model": {
+    "action_dim": 32,
+    "action_horizon": 10,
+    "max_token_len": 200,
+    "dtype": "bfloat16",
+    "paligemma_variant": "gemma_2b",
+    "action_expert_variant": "gemma_300m",
+    "pi05": true,
+    "discrete_state_input": true,
+    "pytorch_compile_mode": "max-autotune"
+  },
+  "repo_id": "maniskill_peginsertionside_centered3mm_joint_recovery100x4",
+  "use_side_camera": false,
+  "action_dim": 8,
+  "default_prompt": "insert the peg in the hole",
+  "prompt_from_task": true,
+  "seed": 0,
+  "batch_size": 32,
+  "num_workers": 4,
+  "num_train_steps": 30000,
+  "save_interval": 5000,
+  "keep_period": 5000,
+  "log_interval": 20,
+  "ema_decay": 0.999,
+  "pytorch_training_precision": "bfloat16",
+  "lr_schedule": {
+    "warmup_steps": 500,
+    "peak_lr": 2.5e-05,
+    "decay_steps": 10000,
+    "decay_lr": 2.5e-06
+  },
+  "optimizer": {
+    "b1": 0.9,
+    "b2": 0.95,
+    "eps": 1e-08,
+    "weight_decay": 1e-10,
+    "clip_gradient_norm": 1.0
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "workers": 2,
+  "checkpoints": [
+    440,
+    460,
+    480,
+    500
+  ],
+  "flow_seeds": [
+    0,
+    1,
+    2
+  ],
+  "episodes": 100,
+  "reset_seeds": {
+    "seen": 7,
+    "unseen": 1007
+  }
+}

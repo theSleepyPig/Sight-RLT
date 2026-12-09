@@ -1,0 +1,817 @@
+{
+  "format_version": 1,
+  "task": "RavensKitting-v1",
+  "source_repository": "https://github.com/google-research/ravens",
+  "source_revision": "4752ffab487ebd387781ad7890aa540ae2780970",
+  "license": "Apache-2.0; see RAVENS_LICENSE",
+  "xy_scale": 0.003,
+  "z_scale": 0.001,
+  "board_size_m": 0.15,
+  "clearance_m": 0.001,
+  "train_shape_ids": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+  ],
+  "test_shape_ids": [
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "shapes": [
+    {
+      "shape_id": 0,
+      "symmetry_rad": 6.283185307179586,
+      "mesh_sha256": "60a162f69392104f7bb05c3b4ae35c15ff21df1e07b08c929217bd4aefd8b991",
+      "bounds_m": [
+        [
+          -0.020256,
+          -0.028371,
+          0.0
+        ],
+        [
+          0.020256,
+          0.028371,
+          0.02
+        ]
+      ],
+      "extents_m": [
+        0.040512,
+        0.056742,
+        0.02
+      ],
+      "cell_size_m": 0.0005,
+      "clearance_requested_m": 0.001,
+      "clearance_effective_center_m": 0.0015,
+      "clearance_actual_collision_m": 0.000999999999999987,
+      "fixture_rectangle_count": 92,
+      "object_collision_rectangle_count": 76,
+      "grasp_rectangle": [
+        -0.014499999999999996,
+        6.938893903907228e-18,
+        0.006000000000000002,
+        0.028500000000000004
+      ],
+      "grasp_closing_axis_local": [
+        1.0,
+        0.0
+      ],
+      "grasp_width_m": 0.012000000000000004
+    },
+    {
+      "shape_id": 1,
+      "symmetry_rad": 6.283185307179586,
+      "mesh_sha256": "938370ba36b9583231a16fefd8add4ff7d9794ee9f5b2d3f5961355d4c6a6f51",
+      "bounds_m": [
+        [
+          -0.0249405,
+          -0.028476,
+          0.0
+        ],
+        [
+          0.0249405,
+          0.028476,
+          0.02
+        ]
+      ],
+      "extents_m": [
+        0.049881,
+        0.056952,
+        0.02
+      ],
+      "cell_size_m": 0.0005,
+      "clearance_requested_m": 0.001,
+      "clearance_effective_center_m": 0.0015,
+      "clearance_actual_collision_m": 0.000999999999999987,
+      "fixture_rectangle_count": 119,
+      "object_collision_rectangle_count": 100,
+      "grasp_rectangle": [
+        3.469446951953614e-18,
+        -0.0072499999999999995,
+        0.015999999999999997,
+        0.005249999999999998
+      ],
+      "grasp_closing_axis_local": [
+        0.0,
+        1.0
+      ],
+      "grasp_width_m": 0.010499999999999995
+    },
+    {
+      "shape_id": 2,
+      "symmetry_rad": 2.0943951023931953,
+      "mesh_sha256": "bf2c99a0a99a7b2f3b7e2eb569c11c0144192adfbd484b32594f2032b570a8d5",
+      "bounds_m": [
+        [
+          -0.03,
+          -0.03,
+          0.0
+        ],
+        [
+          0.03,
+          0.03,
+          0.02
+        ]
+      ],
+      "extents_m": [
+        0.06,
+        0.06,
+        0.02
+      ],
+      "cell_size_m": 0.0005,
+      "clearance_requested_m": 0.001,
+      "clearance_effective_center_m": 0.0015,
+      "clearance_actual_collision_m": 0.000999999999999987,
+      "fixture_rectangle_count": 130,
+      "object_collision_rectangle_count": 119,
+      "grasp_rectangle": [
+        0.0,
+        0.01475,
+        0.015,
+        0.01525
+      ],
+      "grasp_closing_axis_local": [
+        1.0,
+        0.0
+      ],
+      "grasp_width_m": 0.03
+    },
+    {
+      "shape_id": 3,
+      "symmetry_rad": 1.5707963267948966,
+      "mesh_sha256": "a15a58b0956b2ea82402b0e300f97a4e112065ff1bc6dc4254234cec8da39408",
+      "bounds_m": [
+        [
+          -0.03,
+          -0.03,
+          0.0
+        ],
+        [
+          0.03,
+          0.03,
+          0.02
+        ]
+      ],
+      "extents_m": [
+        0.06,
+        0.06,
+        0.02
+      ],
+      "cell_size_m": 0.0005,
+      "clearance_requested_m": 0.001,
+      "clearance_effective_center_m": 0.0015,
+      "clearance_actual_collision_m": 0.0010000000000000009,
+      "fixture_rectangle_count": 12,
+      "object_collision_rectangle_count": 1,
+      "grasp_rectangle": [
+        0.0,
+        0.0,
+        0.03,
+        0.03
+      ],
+      "grasp_closing_axis_local": [
+        1.0,
+        0.0
+      ],
+      "grasp_width_m": 0.06
+    },
+    {
+      "shape_id": 4,
+      "symmetry_rad": 1.5707963267948966,
+      "mesh_sha256": "76239d691ec31cfaf144574b237789007be43431605f14c07a7e70e3a71eb00c",
+      "bounds_m": [
+        [
+          -0.03,
+          -0.03,
+          0.0
+        ],
+        [
+          0.03,
+          0.03,
+          0.02
+        ]
+      ],
+      "extents_m": [
+        0.06,
+        0.06,
+        0.02
+      ],
+      "cell_size_m": 0.0005,
+      "clearance_requested_m": 0.001,
+      "clearance_effective_center_m": 0.0015,
+      "clearance_actual_collision_m": 0.000999999999999994,
+      "fixture_rectangle_count": 24,
+      "object_collision_rectangle_count": 3,
+      "grasp_rectangle": [
+        0.0,
+        0.0,
+        0.015,
+        0.03
+      ],
+      "grasp_closing_axis_local": [
+        1.0,
+        0.0
+      ],
+      "grasp_width_m": 0.03
+    },
+    {
+      "shape_id": 5,
+      "symmetry_rad": 6.283185307179586,
+      "mesh_sha256": "d3bf8cc80699beb3d01df1c1cedf8f8e602b6c9a595fdc81246dda32980288f8",
+      "bounds_m": [
+        [
+          -0.03,
+          -0.03,
+          0.0
+        ],
+        [
+          0.03,
+          0.03,
+          0.02
+        ]
+      ],
+      "extents_m": [
+        0.06,
+        0.06,
+        0.02
+      ],
+      "cell_size_m": 0.0005,
+      "clearance_requested_m": 0.001,
+      "clearance_effective_center_m": 0.0015,
+      "clearance_actual_collision_m": 0.0010000000000000009,
+      "fixture_rectangle_count": 18,
+      "object_collision_rectangle_count": 2,
+      "grasp_rectangle": [
+        0.021000000000000005,
+        0.0,
+        0.008999999999999994,
+        0.03
+      ],
+      "grasp_closing_axis_local": [
+        1.0,
+        0.0
+      ],
+      "grasp_width_m": 0.017999999999999988
+    },
+    {
+      "shape_id": 6,
+      "symmetry_rad": 3.141592653589793,
+      "mesh_sha256": "b9957b2bf60ff6b1fae3c98dbbe760bd3112141364a2ee3259b79949878e1492",
+      "bounds_m": [
+        [
+          -0.0375,
+          -0.03,
+          0.0
+        ],
+        [
+          0.0375,
+          0.03,
+          0.02
+        ]
+      ],
+      "extents_m": [
+        0.075,
+        0.06,
+        0.02
+      ],
+      "cell_size_m": 0.0005,
+      "clearance_requested_m": 0.001,
+      "clearance_effective_center_m": 0.0015,
+      "clearance_actual_collision_m": 0.000999999999999987,
+      "fixture_rectangle_count": 248,
+      "object_collision_rectangle_count": 119,
+      "grasp_rectangle": [
+        3.469446951953614e-18,
+        3.469446951953614e-18,
+        0.018,
+        0.015999999999999997
+      ],
+      "grasp_closing_axis_local": [
+        0.0,
+        1.0
+      ],
+      "grasp_width_m": 0.031999999999999994
+    },
+    {
+      "shape_id": 7,
+      "symmetry_rad": 1.2566370614359172,
+      "mesh_sha256": "7b8ef01054fe6b3c13583e384c354083580fcb26df299c37fb736a40c9ca0dc0",
+      "bounds_m": [
+        [
+          -0.028578,
+          -0.02718,
+          0.0
+        ],
+        [
+          0.028578,
+          0.02718,
+          0.020032
+        ]
+      ],
+      "extents_m": [
+        0.057156,
+        0.05436,
+        0.020032
+      ],
+      "cell_size_m": 0.0005,
+      "clearance_requested_m": 0.001,
+      "clearance_effective_center_m": 0.0015,
+      "clearance_actual_collision_m": 0.000999999999999987,
+      "fixture_rectangle_count": 136,
+      "object_collision_rectangle_count": 93,
+      "grasp_rectangle": [
+        3.469446951953614e-18,
+        0.0062500000000000056,
+        0.018,
+        0.020750000000000005
+      ],
+      "grasp_closing_axis_local": [
+        1.0,
+        0.0
+      ],
+      "grasp_width_m": 0.036
+    },
+    {
+      "shape_id": 8,
+      "symmetry_rad": 3.141592653589793,
+      "mesh_sha256": "a9bbe4e3e80268f024f5fd0c271a63bbea0f95aa0eaec69eef34527cb9c7ce4f",
+      "bounds_m": [
+        [
+          -0.0375,
+          -0.0225,
+          0.0
+        ],
+        [
+          0.0375,
+          0.0225,
+          0.02
+        ]
+      ],
+      "extents_m": [
+        0.075,
+        0.045,
+        0.02
+      ],
+      "cell_size_m": 0.0005,
+      "clearance_requested_m": 0.001,
+      "clearance_effective_center_m": 0.0015,
+      "clearance_actual_collision_m": 0.0009999999999999905,
+      "fixture_rectangle_count": 12,
+      "object_collision_rectangle_count": 1,
+      "grasp_rectangle": [
+        3.469446951953614e-18,
+        3.469446951953614e-18,
+        0.037500000000000006,
+        0.022500000000000003
+      ],
+      "grasp_closing_axis_local": [
+        0.0,
+        1.0
+      ],
+      "grasp_width_m": 0.045000000000000005
+    },
+    {
+      "shape_id": 9,
+      "symmetry_rad": 1.5707963267948966,
+      "mesh_sha256": "088a0f0a4c4ab7077acf91396c44868564aab2eb290a4ab1fed575ef366f2d6f",
+      "bounds_m": [
+        [
+          -0.03,
+          -0.03,
+          0.0
+        ],
+        [
+          0.03,
+          0.03,
+          0.02
+        ]
+      ],
+      "extents_m": [
+        0.06,
+        0.06,
+        0.02
+      ],
+      "cell_size_m": 0.0005,
+      "clearance_requested_m": 0.001,
+      "clearance_effective_center_m": 0.0015,
+      "clearance_actual_collision_m": 0.000999999999999987,
+      "fixture_rectangle_count": 160,
+      "object_collision_rectangle_count": 71,
+      "grasp_rectangle": [
+        0.0,
+        6.938893903907228e-18,
+        0.012999999999999998,
+        0.023
+      ],
+      "grasp_closing_axis_local": [
+        1.0,
+        0.0
+      ],
+      "grasp_width_m": 0.025999999999999995
+    },
+    {
+      "shape_id": 10,
+      "symmetry_rad": 1.2566370614359172,
+      "mesh_sha256": "e8257e81b7a7dbafc8407df95de452f1839aed43f152379c9722589fb0724127",
+      "bounds_m": [
+        [
+          -0.02877,
+          -0.030252,
+          0.0
+        ],
+        [
+          0.02877,
+          0.030252,
+          0.02
+        ]
+      ],
+      "extents_m": [
+        0.05754,
+        0.060504,
+        0.02
+      ],
+      "cell_size_m": 0.0005,
+      "clearance_requested_m": 0.001,
+      "clearance_effective_center_m": 0.0015,
+      "clearance_actual_collision_m": 0.000999999999999987,
+      "fixture_rectangle_count": 143,
+      "object_collision_rectangle_count": 97,
+      "grasp_rectangle": [
+        -0.004999999999999994,
+        0.0,
+        0.014000000000000002,
+        0.015
+      ],
+      "grasp_closing_axis_local": [
+        1.0,
+        0.0
+      ],
+      "grasp_width_m": 0.028000000000000004
+    },
+    {
+      "shape_id": 11,
+      "symmetry_rad": 0.0,
+      "mesh_sha256": "46d0d59fde0ec995c038e69d6c051e4825fa7a39c778d539957fb76f2269189e",
+      "bounds_m": [
+        [
+          -0.03,
+          -0.03,
+          0.0
+        ],
+        [
+          0.03,
+          0.03,
+          0.02
+        ]
+      ],
+      "extents_m": [
+        0.06,
+        0.06,
+        0.02
+      ],
+      "cell_size_m": 0.0005,
+      "clearance_requested_m": 0.001,
+      "clearance_effective_center_m": 0.0015,
+      "clearance_actual_collision_m": 0.000999999999999987,
+      "fixture_rectangle_count": 152,
+      "object_collision_rectangle_count": 71,
+      "grasp_rectangle": [
+        3.469446951953614e-18,
+        3.469446951953614e-18,
+        0.021,
+        0.021500000000000002
+      ],
+      "grasp_closing_axis_local": [
+        1.0,
+        0.0
+      ],
+      "grasp_width_m": 0.042
+    },
+    {
+      "shape_id": 12,
+      "symmetry_rad": 6.283185307179586,
+      "mesh_sha256": "0b970f21052f1bab4a04c0d7c5477810e2904f423d617f9a4ee67f51a14f95ea",
+      "bounds_m": [
+        [
+          -0.022683,
+          -0.0291,
+          0.0
+        ],
+        [
+          0.022683,
+          0.0291,
+          0.02
+        ]
+      ],
+      "extents_m": [
+        0.045366,
+        0.0582,
+        0.02
+      ],
+      "cell_size_m": 0.0005,
+      "clearance_requested_m": 0.001,
+      "clearance_effective_center_m": 0.0015,
+      "clearance_actual_collision_m": 0.000999999999999987,
+      "fixture_rectangle_count": 123,
+      "object_collision_rectangle_count": 86,
+      "grasp_rectangle": [
+        0.016750000000000008,
+        -0.010999999999999996,
+        0.005749999999999998,
+        0.015
+      ],
+      "grasp_closing_axis_local": [
+        1.0,
+        0.0
+      ],
+      "grasp_width_m": 0.011499999999999996
+    },
+    {
+      "shape_id": 13,
+      "symmetry_rad": 6.283185307179586,
+      "mesh_sha256": "5d348d467628a8090ad65aefff50372a9d1e6991c70389b103de7710734d5551",
+      "bounds_m": [
+        [
+          -0.0234795,
+          -0.028371,
+          0.0
+        ],
+        [
+          0.0234795,
+          0.028371,
+          0.02
+        ]
+      ],
+      "extents_m": [
+        0.046959,
+        0.056742,
+        0.02
+      ],
+      "cell_size_m": 0.0005,
+      "clearance_requested_m": 0.001,
+      "clearance_effective_center_m": 0.0015,
+      "clearance_actual_collision_m": 0.000999999999999987,
+      "fixture_rectangle_count": 132,
+      "object_collision_rectangle_count": 93,
+      "grasp_rectangle": [
+        6.938893903907228e-18,
+        -0.016999999999999994,
+        0.005999999999999998,
+        0.009500000000000001
+      ],
+      "grasp_closing_axis_local": [
+        1.0,
+        0.0
+      ],
+      "grasp_width_m": 0.011999999999999997
+    },
+    {
+      "shape_id": 14,
+      "symmetry_rad": 6.283185307179586,
+      "mesh_sha256": "c3744bb784d61a841e9680ac55cc3ed0ccb5680100c9c361c9716f60e02fd737",
+      "bounds_m": [
+        [
+          -0.015978,
+          -0.028371,
+          0.0
+        ],
+        [
+          0.015978,
+          0.028371,
+          0.02
+        ]
+      ],
+      "extents_m": [
+        0.031956,
+        0.056742,
+        0.02
+      ],
+      "cell_size_m": 0.0005,
+      "clearance_requested_m": 0.001,
+      "clearance_effective_center_m": 0.0015,
+      "clearance_actual_collision_m": 0.0009999999999999835,
+      "fixture_rectangle_count": 20,
+      "object_collision_rectangle_count": 4,
+      "grasp_rectangle": [
+        -0.009999999999999992,
+        6.938893903907228e-18,
+        0.006000000000000002,
+        0.028500000000000004
+      ],
+      "grasp_closing_axis_local": [
+        1.0,
+        0.0
+      ],
+      "grasp_width_m": 0.012000000000000004
+    },
+    {
+      "shape_id": 15,
+      "symmetry_rad": 6.283185307179586,
+      "mesh_sha256": "46413012c5568537d8c5951ed5e40948950185d110fcedaf08eafff62df946d5",
+      "bounds_m": [
+        [
+          -0.03,
+          -0.03,
+          0.0
+        ],
+        [
+          0.03,
+          0.03,
+          0.02
+        ]
+      ],
+      "extents_m": [
+        0.06,
+        0.06,
+        0.02
+      ],
+      "cell_size_m": 0.0005,
+      "clearance_requested_m": 0.001,
+      "clearance_effective_center_m": 0.0015,
+      "clearance_actual_collision_m": 0.0010000000000000009,
+      "fixture_rectangle_count": 15,
+      "object_collision_rectangle_count": 2,
+      "grasp_rectangle": [
+        0.0,
+        -0.020999999999999998,
+        0.03,
+        0.009000000000000001
+      ],
+      "grasp_closing_axis_local": [
+        0.0,
+        1.0
+      ],
+      "grasp_width_m": 0.018000000000000002
+    },
+    {
+      "shape_id": 16,
+      "symmetry_rad": 0.0,
+      "mesh_sha256": "692f86189041cb4195ae6c94a2af42255f5150a9056c09619e76ff4566c3a577",
+      "bounds_m": [
+        [
+          -0.03,
+          -0.03,
+          0.0
+        ],
+        [
+          0.03,
+          0.03,
+          0.02
+        ]
+      ],
+      "extents_m": [
+        0.06,
+        0.06,
+        0.02
+      ],
+      "cell_size_m": 0.0005,
+      "clearance_requested_m": 0.001,
+      "clearance_effective_center_m": 0.0015,
+      "clearance_actual_collision_m": 0.000999999999999987,
+      "fixture_rectangle_count": 177,
+      "object_collision_rectangle_count": 122,
+      "grasp_rectangle": [
+        3.469446951953614e-18,
+        -0.018249999999999995,
+        0.0185,
+        0.005749999999999998
+      ],
+      "grasp_closing_axis_local": [
+        0.0,
+        1.0
+      ],
+      "grasp_width_m": 0.011499999999999996
+    },
+    {
+      "shape_id": 17,
+      "symmetry_rad": 1.0471975511965976,
+      "mesh_sha256": "802b9fa616c354750190b243017c259e64e56f822f5879b6600254089c9a4bd2",
+      "bounds_m": [
+        [
+          -0.02598,
+          -0.03,
+          0.0
+        ],
+        [
+          0.02598,
+          0.03,
+          0.02
+        ]
+      ],
+      "extents_m": [
+        0.05196,
+        0.06,
+        0.02
+      ],
+      "cell_size_m": 0.0005,
+      "clearance_requested_m": 0.001,
+      "clearance_effective_center_m": 0.0015,
+      "clearance_actual_collision_m": 0.000999999999999987,
+      "fixture_rectangle_count": 132,
+      "object_collision_rectangle_count": 61,
+      "grasp_rectangle": [
+        6.938893903907228e-18,
+        3.469446951953614e-18,
+        0.024,
+        0.016499999999999997
+      ],
+      "grasp_closing_axis_local": [
+        0.0,
+        1.0
+      ],
+      "grasp_width_m": 0.032999999999999995
+    },
+    {
+      "shape_id": 18,
+      "symmetry_rad": 6.283185307179586,
+      "mesh_sha256": "5e53a2b1fddbb97de8275945bc552b0bae657c1e57463840466f8a5b1c1ec22d",
+      "bounds_m": [
+        [
+          -0.028734,
+          -0.026388,
+          0.0
+        ],
+        [
+          0.028734,
+          0.026388,
+          0.02
+        ]
+      ],
+      "extents_m": [
+        0.057468,
+        0.052776,
+        0.02
+      ],
+      "cell_size_m": 0.0005,
+      "clearance_requested_m": 0.001,
+      "clearance_effective_center_m": 0.0015,
+      "clearance_actual_collision_m": 0.000999999999999987,
+      "fixture_rectangle_count": 170,
+      "object_collision_rectangle_count": 107,
+      "grasp_rectangle": [
+        3.469446951953614e-18,
+        0.004750000000000004,
+        0.0205,
+        0.014249999999999999
+      ],
+      "grasp_closing_axis_local": [
+        0.0,
+        1.0
+      ],
+      "grasp_width_m": 0.028499999999999998
+    },
+    {
+      "shape_id": 19,
+      "symmetry_rad": 6.283185307179586,
+      "mesh_sha256": "457fa0d62fe12caf0a4b427036aacdf9cb8dbc4392b238e0127f61a5c9e96239",
+      "bounds_m": [
+        [
+          -0.026994,
+          -0.028371,
+          0.0
+        ],
+        [
+          0.026994,
+          0.028371,
+          0.02
+        ]
+      ],
+      "extents_m": [
+        0.053988,
+        0.056742,
+        0.02
+      ],
+      "cell_size_m": 0.0005,
+      "clearance_requested_m": 0.001,
+      "clearance_effective_center_m": 0.0015,
+      "clearance_actual_collision_m": 0.000999999999999987,
+      "fixture_rectangle_count": 96,
+      "object_collision_rectangle_count": 63,
+      "grasp_rectangle": [
+        0.021000000000000005,
+        6.938893903907228e-18,
+        0.006000000000000005,
+        0.028500000000000004
+      ],
+      "grasp_closing_axis_local": [
+        1.0,
+        0.0
+      ],
+      "grasp_width_m": 0.01200000000000001
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "base_config": "pi05_maniskill_full_charger_joint_recovery100x4_slowalign_v9_clearance1mm_sidezoom_fov045_kitmatched_v1",
+  "dataset": "maniskill_plugcharger_kitmatched_sidezoom_v1_recovery100x4",
+  "prompt": "insert the charger into the receptacle",
+  "env_id": "PlugCharger-v1",
+  "sample_count": 73915,
+  "online_defaults": {
+    "charger_socket_yaw_half_range_deg": 10.0
+  },
+  "views": 3,
+  "normalization_sha256": "e03f21bfb5575593e9eeb068f5339b302de5eefd657d333d585a71663855604a"
+}

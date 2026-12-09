@@ -1,0 +1,9 @@
+{
+  "base_config": "pi05_maniskill_full_lift_stable_v8_joint_1x100_10hz_slow_once_threeview",
+  "dataset": "maniskill_lift_stable_v8_joint_1x100_10hz_slow_once_threeview",
+  "prompt": "pick up the peg, stand it upright on the square pedestal, and release it",
+  "env_id": "LiftPegUprightStable-v8",
+  "sample_count": 26627,
+  "views": 3,
+  "normalization_sha256": "e812fe5f40f7afeb9db238a38a8a02c198db28ec67219f4088c47860475f9d59"
+}

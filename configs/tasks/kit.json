@@ -1,0 +1,9 @@
+{
+  "base_config": "pi05_maniskill_full_ravens_kitting_lshape_joint_noise02_v16_100x4",
+  "dataset": "maniskill_ravens_kitting_lshape_c1p5mm_depth20_easy_v16_yaw30_goal20_noise02_nearalign_100x4",
+  "prompt": "pick up the L-shaped piece and place it completely into the matching slot",
+  "env_id": "RavensKittingYaw30Goal20Noise02-v16",
+  "sample_count": 80416,
+  "views": 2,
+  "normalization_sha256": "c9e8f66aced75c27a8a4e0fbc970c92c046cfdf90574413c0209be9b87e8406d"
+}

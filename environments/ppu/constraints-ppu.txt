@@ -1,0 +1,9 @@
+# These packages are supplied by the Alibaba Cloud PPU 2.0 training image.
+# Keep them out of the normal OpenPI resolver: replacing any of them with a
+# public PyPI wheel removes the PPU-specific runtime integration.
+torch==2.8.0
+torchvision==0.23.0
+torchaudio==2.8.0
+deepspeed==0.14.4
+triton==3.4.0+gitd427786a
+

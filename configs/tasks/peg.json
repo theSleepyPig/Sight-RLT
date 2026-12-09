@@ -1,0 +1,9 @@
+{
+  "base_config": "pi05_maniskill_full_centeredpeg_joint_recovery100x4",
+  "dataset": "maniskill_peginsertionside_centered3mm_joint_recovery100x4",
+  "prompt": "insert the peg in the hole",
+  "env_id": "PegInsertionSideCentered3mm-v1",
+  "sample_count": 45223,
+  "views": 2,
+  "normalization_sha256": "49a01f52984961fa0b81877e87f8f3f71688256b7a89dcf269f1b204c3131769"
+}

@@ -1,0 +1,4 @@
+# Install from the repository root in Python 3.11.
+-e ./third_party/ManiSkill
+-e ./packages/openpi-client
+-e .

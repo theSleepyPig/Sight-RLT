@@ -1,0 +1,58 @@
+{
+  "peg/rlt": {
+    "readout_sha256": "5ac01e2be73c36ed94fb43082adaae6ebd3b3f9c8d8d26cc2e4932d3698ba625",
+    "base_config": "pi05_maniskill_full_centeredpeg_joint_recovery100x4",
+    "base_step": "30000",
+    "hf_repo": "xuanzhu07/Sight-RLT",
+    "hf_revision": "08b18a0f62e667a837fc8676cb410a661ea99404"
+  },
+  "peg/sight": {
+    "readout_sha256": "7a4959b0603c42be04c6548c9534d1dcfc8fdcbc7a493f7a450d02fad187a7ba",
+    "base_config": "pi05_maniskill_full_centeredpeg_joint_recovery100x4",
+    "base_step": "30000",
+    "hf_repo": "xuanzhu07/Sight-RLT",
+    "hf_revision": "08b18a0f62e667a837fc8676cb410a661ea99404"
+  },
+  "kit/rlt": {
+    "readout_sha256": "8e0c19362fbc29a3d967fbfa0f906ee9bccaa64d488b46c13807a32f0ffbfbcd",
+    "base_config": "pi05_maniskill_full_ravens_kitting_lshape_joint_noise02_v16_100x4",
+    "base_step": "25000",
+    "hf_repo": "xuanzhu07/Sight-RLT",
+    "hf_revision": "08b18a0f62e667a837fc8676cb410a661ea99404"
+  },
+  "kit/sight": {
+    "readout_sha256": "37a1bd6073ffd774252df78fe5a2f7830b65e252d19f986a0531637bbb980c29",
+    "base_config": "pi05_maniskill_full_ravens_kitting_lshape_joint_noise02_v16_100x4",
+    "base_step": "25000",
+    "hf_repo": "xuanzhu07/Sight-RLT",
+    "hf_revision": "08b18a0f62e667a837fc8676cb410a661ea99404"
+  },
+  "lift/rlt": {
+    "readout_sha256": "1e0265c58a045d3a4969f72740cd99fae134906f7738429bb9669313462a5958",
+    "base_config": "pi05_maniskill_full_lift_stable_v8_joint_1x100_10hz_slow_once_threeview",
+    "base_step": "25000",
+    "hf_repo": "xuanzhu07/Sight-RLT",
+    "hf_revision": "08b18a0f62e667a837fc8676cb410a661ea99404"
+  },
+  "lift/sight": {
+    "readout_sha256": "6d734353744ed616388f889b734189a414c46d86b76dbd560437f5a63d1b9b0a",
+    "base_config": "pi05_maniskill_full_lift_stable_v8_joint_1x100_10hz_slow_once_threeview",
+    "base_step": "25000",
+    "hf_repo": "xuanzhu07/Sight-RLT",
+    "hf_revision": "08b18a0f62e667a837fc8676cb410a661ea99404"
+  },
+  "charger/rlt": {
+    "readout_sha256": "2b523a6c4a2d91b9ad04ada05871b797d13f901b8bfb1ccc39f49c7d124decb4",
+    "base_config": "pi05_maniskill_full_charger_joint_recovery100x4_slowalign_v9_clearance1mm_sidezoom_fov045_kitmatched_v1",
+    "base_step": "30000",
+    "hf_repo": "xuanzhu07/Sight-RLT",
+    "hf_revision": "08b18a0f62e667a837fc8676cb410a661ea99404"
+  },
+  "charger/sight": {
+    "readout_sha256": "2b48b55adf20adfc87ce016d987249376e245f1d6fadb421f03ca64c89f7a9f5",
+    "base_config": "pi05_maniskill_full_charger_joint_recovery100x4_slowalign_v9_clearance1mm_sidezoom_fov045_kitmatched_v1",
+    "base_step": "30000",
+    "hf_repo": "xuanzhu07/Sight-RLT",
+    "hf_revision": "08b18a0f62e667a837fc8676cb410a661ea99404"
+  }
+}
